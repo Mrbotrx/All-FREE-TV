@@ -125,7 +125,7 @@
                 "sprite_url": null
               },
               "stream": {
-                "url": "https://tvsen7.aynaott.com/Sports1/index.m3u8",
+                "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8",
                 "urls": null
               },
               "taxonomies": {
@@ -977,16 +977,16 @@
               "taxonomies": {
                 "category": [
                   {
-                    "id": "019efa45-d874-73b1-8fbc-6f37e23c2789",
-                    "slug": "channel-sports",
-                    "title": "Sports",
-                    "nav_path": "/t/category/channel-sports"
-                  },
-                  {
                     "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
                     "slug": "channel-channels",
                     "title": "Channels",
                     "nav_path": "/t/category/channel-channels"
+                  },
+                  {
+                    "id": "019efa45-d874-73b1-8fbc-6f37e23c2789",
+                    "slug": "channel-sports",
+                    "title": "Sports",
+                    "nav_path": "/t/category/channel-sports"
                   }
                 ]
               },
@@ -1903,7 +1903,7 @@
                 "sprite_url": null
               },
               "stream": {
-                "url": "https://tvsen7.aynaott.com/Sports1/index.m3u8",
+                "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8",
                 "urls": null
               },
               "taxonomies": {
@@ -2192,6 +2192,314 @@
             "reason": null
           },
           "items": [
+            {
+              "id": "019de785-3962-77a1-8f50-c541bb5a02c7",
+              "type": "live-tvs",
+              "object": "stream",
+              "slug": "t-sports-hd",
+              "title": "T Sports HD",
+              "description": "T Sports HD brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.",
+              "label": null,
+              "nav_path": "/live-tvs/t-sports-hd",
+              "starts_at": null,
+              "ends_at": null,
+              "access": {
+                "level": "subscription",
+                "label": "Subscribe",
+                "options": [],
+                "summary": {
+                  "badge": "subscription",
+                  "cta": "subscribe",
+                  "price_from": 50,
+                  "currency": "BDT",
+                  "paths": [
+                    "subscription"
+                  ]
+                }
+              },
+              "images": {
+                "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg",
+                "thumbnail_wide_url": null,
+                "poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg",
+                "poster_wide_url": null,
+                "background_thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg",
+                "background_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg",
+                "animated_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg",
+                "mnemonic_url": null,
+                "sprite_url": null
+              },
+              "stream": {
+                "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8",
+                "urls": null
+              },
+              "taxonomies": {
+                "category": [
+                  {
+                    "id": "019efa45-d480-7170-890d-c5eec377e6b9",
+                    "slug": "channel-football",
+                    "title": "Football",
+                    "nav_path": "/t/category/channel-football"
+                  },
+                  {
+                    "id": "019efa45-d634-79d3-a14c-9be603ffdfbe",
+                    "slug": "channel-bangla",
+                    "title": "Bangla",
+                    "nav_path": "/t/category/channel-bangla"
+                  },
+                  {
+                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
+                    "slug": "channel-channels",
+                    "title": "Channels",
+                    "nav_path": "/t/category/channel-channels"
+                  },
+                  {
+                    "id": "019efa45-d46f-7470-8b06-6cd3702f41b0",
+                    "slug": "channel-cricket",
+                    "title": "Cricket",
+                    "nav_path": "/t/category/channel-cricket"
+                  },
+                  {
+                    "id": "019efa45-d874-73b1-8fbc-6f37e23c2789",
+                    "slug": "channel-sports",
+                    "title": "Sports",
+                    "nav_path": "/t/category/channel-sports"
+                  }
+                ]
+              },
+              "access_policy": null,
+              "access_verdict": {
+                "allowed": true,
+                "reason": null
+              },
+              "template": "stream",
+              "content_rating": {
+                "name": "G",
+                "description": "No Restriction",
+                "min_age": 0
+              }
+            },
+            {
+              "id": "019de785-39b9-7313-8fe1-ced68786a50b",
+              "type": "live-tvs",
+              "object": "stream",
+              "slug": "willow-tv",
+              "title": "Willow TV",
+              "description": "Willow TV brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.",
+              "label": null,
+              "nav_path": "/live-tvs/willow-tv",
+              "starts_at": null,
+              "ends_at": null,
+              "access": {
+                "level": "subscription",
+                "label": "Subscribe",
+                "options": [],
+                "summary": {
+                  "badge": "subscription",
+                  "cta": "subscribe",
+                  "price_from": 50,
+                  "currency": "BDT",
+                  "paths": [
+                    "subscription"
+                  ]
+                }
+              },
+              "images": {
+                "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg",
+                "thumbnail_wide_url": null,
+                "poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg",
+                "poster_wide_url": null,
+                "background_thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg",
+                "background_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg",
+                "animated_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg",
+                "mnemonic_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_500x296.jpg",
+                "sprite_url": null
+              },
+              "stream": {
+                "url": "https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8",
+                "urls": null
+              },
+              "taxonomies": {
+                "category": [
+                  {
+                    "id": "019efa45-d46f-7470-8b06-6cd3702f41b0",
+                    "slug": "channel-cricket",
+                    "title": "Cricket",
+                    "nav_path": "/t/category/channel-cricket"
+                  },
+                  {
+                    "id": "019efa45-d874-73b1-8fbc-6f37e23c2789",
+                    "slug": "channel-sports",
+                    "title": "Sports",
+                    "nav_path": "/t/category/channel-sports"
+                  },
+                  {
+                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
+                    "slug": "channel-channels",
+                    "title": "Channels",
+                    "nav_path": "/t/category/channel-channels"
+                  }
+                ]
+              },
+              "access_policy": null,
+              "access_verdict": {
+                "allowed": true,
+                "reason": null
+              },
+              "template": "stream",
+              "content_rating": {
+                "name": "G",
+                "description": "No Restriction",
+                "min_age": 0
+              }
+            },
+            {
+              "id": "01a1354e-5a92-70b0-b6d5-9a089d27c2c7",
+              "type": "live-tvs",
+              "object": "stream",
+              "slug": "willow-sports-2",
+              "title": "Willow Sports 2",
+              "description": null,
+              "label": null,
+              "nav_path": "/live-tvs/willow-sports-2",
+              "starts_at": null,
+              "ends_at": null,
+              "access": {
+                "level": "subscription",
+                "label": "Subscribe",
+                "options": [],
+                "summary": {
+                  "badge": "subscription",
+                  "cta": "subscribe",
+                  "price_from": 50,
+                  "currency": "BDT",
+                  "paths": [
+                    "subscription"
+                  ]
+                }
+              },
+              "images": {
+                "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_b682a582e7041a8083aa53cefbe9546e_playmist_willow_sports_2.jpg",
+                "thumbnail_wide_url": null,
+                "poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_04883c326e4179c64452faa654679645_playmist_willow_sports_2.jpg",
+                "poster_wide_url": null,
+                "background_thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_b682a582e7041a8083aa53cefbe9546e_playmist_willow_sports_2.jpg",
+                "background_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_04883c326e4179c64452faa654679645_playmist_willow_sports_2.jpg",
+                "animated_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_04883c326e4179c64452faa654679645_playmist_willow_sports_2.jpg",
+                "mnemonic_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_8b7654a37852b1566fe0ea027ea8bc0d_playmist_willow_sports_2.jpg",
+                "sprite_url": null
+              },
+              "stream": {
+                "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8",
+                "urls": null
+              },
+              "taxonomies": {
+                "category": [
+                  {
+                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
+                    "slug": "channel-channels",
+                    "title": "Channels",
+                    "nav_path": "/t/category/channel-channels"
+                  },
+                  {
+                    "id": "019efa45-d46f-7470-8b06-6cd3702f41b0",
+                    "slug": "channel-cricket",
+                    "title": "Cricket",
+                    "nav_path": "/t/category/channel-cricket"
+                  },
+                  {
+                    "id": "019efa45-d874-73b1-8fbc-6f37e23c2789",
+                    "slug": "channel-sports",
+                    "title": "Sports",
+                    "nav_path": "/t/category/channel-sports"
+                  },
+                  {
+                    "id": "019f3c09-7073-7070-85f8-e038e229d82a",
+                    "slug": "sports",
+                    "title": "sports",
+                    "nav_path": "/t/category/sports"
+                  }
+                ]
+              },
+              "access_policy": null,
+              "access_verdict": {
+                "allowed": true,
+                "reason": null
+              },
+              "template": "stream",
+              "content_rating": {
+                "name": "G",
+                "description": "No Restriction",
+                "min_age": 0
+              }
+            },
+            {
+              "id": "019de785-3955-7c15-983a-4bc06362816a",
+              "type": "live-tvs",
+              "object": "stream",
+              "slug": "ntv",
+              "title": "NTV",
+              "description": "NTV brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.\n",
+              "label": null,
+              "nav_path": "/live-tvs/ntv",
+              "starts_at": null,
+              "ends_at": null,
+              "access": {
+                "level": "subscription",
+                "label": "Subscribe",
+                "options": [],
+                "summary": {
+                  "badge": "subscription",
+                  "cta": "subscribe",
+                  "price_from": 50,
+                  "currency": "BDT",
+                  "paths": [
+                    "subscription"
+                  ]
+                }
+              },
+              "images": {
+                "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
+                "thumbnail_wide_url": null,
+                "poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
+                "poster_wide_url": null,
+                "background_thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
+                "background_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
+                "animated_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
+                "mnemonic_url": null,
+                "sprite_url": null
+              },
+              "stream": {
+                "url": "https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8",
+                "urls": null
+              },
+              "taxonomies": {
+                "category": [
+                  {
+                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
+                    "slug": "channel-channels",
+                    "title": "Channels",
+                    "nav_path": "/t/category/channel-channels"
+                  },
+                  {
+                    "id": "019efa45-d634-79d3-a14c-9be603ffdfbe",
+                    "slug": "channel-bangla",
+                    "title": "Bangla",
+                    "nav_path": "/t/category/channel-bangla"
+                  }
+                ]
+              },
+              "access_policy": null,
+              "access_verdict": {
+                "allowed": true,
+                "reason": null
+              },
+              "template": "stream",
+              "content_rating": {
+                "name": "G",
+                "description": "No Restriction",
+                "min_age": 0
+              }
+            },
             {
               "id": "019de785-3953-7390-925e-0b52e8d2cf6b",
               "type": "live-tvs",
@@ -2507,12 +2815,6 @@
               "taxonomies": {
                 "category": [
                   {
-                    "id": "019efa45-d861-77b3-ba90-892c90ebf870",
-                    "slug": "channel-news",
-                    "title": "News",
-                    "nav_path": "/t/category/channel-news"
-                  },
-                  {
                     "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
                     "slug": "channel-channels",
                     "title": "Channels",
@@ -2523,6 +2825,12 @@
                     "slug": "channel-bangla",
                     "title": "Bangla",
                     "nav_path": "/t/category/channel-bangla"
+                  },
+                  {
+                    "id": "019efa45-d861-77b3-ba90-892c90ebf870",
+                    "slug": "channel-news",
+                    "title": "News",
+                    "nav_path": "/t/category/channel-news"
                   }
                 ]
               },
@@ -2681,58 +2989,47 @@
               }
             },
             {
-              "id": "019de785-3955-7c15-983a-4bc06362816a",
+              "id": "019efa45-db60-7ce1-98fe-6fd1abfcec5e",
               "type": "live-tvs",
               "object": "stream",
-              "slug": "ntv",
-              "title": "NTV",
-              "description": "NTV brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.\n",
+              "slug": "peoples-radio",
+              "title": "Peoples Radio",
+              "description": "",
               "label": null,
-              "nav_path": "/live-tvs/ntv",
+              "nav_path": "/live-tvs/peoples-radio",
               "starts_at": null,
               "ends_at": null,
               "access": {
-                "level": "subscription",
-                "label": "Subscribe",
+                "level": "free",
+                "label": "",
                 "options": [],
                 "summary": {
-                  "badge": "subscription",
-                  "cta": "subscribe",
-                  "price_from": 50,
-                  "currency": "BDT",
-                  "paths": [
-                    "subscription"
-                  ]
+                  "badge": null,
+                  "cta": "play",
+                  "price_from": null,
+                  "currency": null,
+                  "paths": []
                 }
               },
               "images": {
-                "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
+                "thumbnail_url": "https://s3.aynaott.com/storage/ca13e9779e95dfb9990887efc48376a7",
                 "thumbnail_wide_url": null,
-                "poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
+                "poster_url": "https://s3.aynaott.com/storage/ef425cbcd957b403867ab83d7c5e869d",
                 "poster_wide_url": null,
-                "background_thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
-                "background_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
-                "animated_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
+                "background_thumbnail_url": "https://s3.aynaott.com/storage/ca13e9779e95dfb9990887efc48376a7",
+                "background_poster_url": "https://s3.aynaott.com/storage/ef425cbcd957b403867ab83d7c5e869d",
+                "animated_poster_url": "https://s3.aynaott.com/storage/ef425cbcd957b403867ab83d7c5e869d",
                 "mnemonic_url": null,
                 "sprite_url": null
               },
-              "stream": {
-                "url": "https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8",
-                "urls": null
-              },
+              "stream": null,
               "taxonomies": {
                 "category": [
                   {
-                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
-                    "slug": "channel-channels",
-                    "title": "Channels",
-                    "nav_path": "/t/category/channel-channels"
-                  },
-                  {
-                    "id": "019efa45-d634-79d3-a14c-9be603ffdfbe",
-                    "slug": "channel-bangla",
-                    "title": "Bangla",
-                    "nav_path": "/t/category/channel-bangla"
+                    "id": "019efa45-d50a-7661-9c5c-7f5a75abdcf6",
+                    "slug": "channel-radio",
+                    "title": "Radio",
+                    "nav_path": "/t/category/channel-radio"
                   }
                 ]
               },
@@ -2817,71 +3114,14 @@
               }
             },
             {
-              "id": "019efa45-db31-7fd1-a7f9-ea6a2973e8ad",
+              "id": "019de785-3980-7029-a5ea-c1e27b34c6d7",
               "type": "live-tvs",
               "object": "stream",
-              "slug": "bangla-radio",
-              "title": "Bangla Radio",
-              "description": "",
+              "slug": "global-tv",
+              "title": "Global TV",
+              "description": " Global TV brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.",
               "label": null,
-              "nav_path": "/live-tvs/bangla-radio",
-              "starts_at": null,
-              "ends_at": null,
-              "access": {
-                "level": "free",
-                "label": "",
-                "options": [],
-                "summary": {
-                  "badge": null,
-                  "cta": "play",
-                  "price_from": null,
-                  "currency": null,
-                  "paths": []
-                }
-              },
-              "images": {
-                "thumbnail_url": "https://s3.aynaott.com/storage/650ac208736099c5a0906204c6fa0b15",
-                "thumbnail_wide_url": null,
-                "poster_url": "https://s3.aynaott.com/storage/0f6770187f022d16c9444d59ab34d0e4",
-                "poster_wide_url": null,
-                "background_thumbnail_url": "https://s3.aynaott.com/storage/650ac208736099c5a0906204c6fa0b15",
-                "background_poster_url": "https://s3.aynaott.com/storage/0f6770187f022d16c9444d59ab34d0e4",
-                "animated_poster_url": "https://s3.aynaott.com/storage/0f6770187f022d16c9444d59ab34d0e4",
-                "mnemonic_url": null,
-                "sprite_url": null
-              },
-              "stream": null,
-              "taxonomies": {
-                "category": [
-                  {
-                    "id": "019efa45-d50a-7661-9c5c-7f5a75abdcf6",
-                    "slug": "channel-radio",
-                    "title": "Radio",
-                    "nav_path": "/t/category/channel-radio"
-                  }
-                ]
-              },
-              "access_policy": null,
-              "access_verdict": {
-                "allowed": true,
-                "reason": null
-              },
-              "template": "stream",
-              "content_rating": {
-                "name": "G",
-                "description": "No Restriction",
-                "min_age": 0
-              }
-            },
-            {
-              "id": "019efa45-e6cf-77d1-ab66-0528b71c3826",
-              "type": "live-tvs",
-              "object": "stream",
-              "slug": "ntv-europe",
-              "title": "NTV Europe",
-              "description": null,
-              "label": null,
-              "nav_path": "/live-tvs/ntv-europe",
+              "nav_path": "/live-tvs/global-tv",
               "starts_at": null,
               "ends_at": null,
               "access": {
@@ -2899,18 +3139,18 @@
                 }
               },
               "images": {
-                "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_7eb39c04f7cf7ab782e6324c484d93e5_playmist_ntv_europe_400x400.jpg",
+                "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e58bddfe000aa3e5df9f7c2e90416d90_playmist_global_tv_400x400.jpg",
                 "thumbnail_wide_url": null,
-                "poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_7eb39c04f7cf7ab782e6324c484d93e5_playmist_ntv_europe_400x400.jpg",
+                "poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e58bddfe000aa3e5df9f7c2e90416d90_playmist_global_tv_400x400.jpg",
                 "poster_wide_url": null,
-                "background_thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_7eb39c04f7cf7ab782e6324c484d93e5_playmist_ntv_europe_400x400.jpg",
-                "background_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_7eb39c04f7cf7ab782e6324c484d93e5_playmist_ntv_europe_400x400.jpg",
-                "animated_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_7eb39c04f7cf7ab782e6324c484d93e5_playmist_ntv_europe_400x400.jpg",
+                "background_thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e58bddfe000aa3e5df9f7c2e90416d90_playmist_global_tv_400x400.jpg",
+                "background_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e58bddfe000aa3e5df9f7c2e90416d90_playmist_global_tv_400x400.jpg",
+                "animated_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e58bddfe000aa3e5df9f7c2e90416d90_playmist_global_tv_400x400.jpg",
                 "mnemonic_url": null,
                 "sprite_url": null
               },
               "stream": {
-                "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8",
+                "url": "https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8",
                 "urls": null
               },
               "taxonomies": {
@@ -2983,205 +3223,6 @@
                     "slug": "channel-radio",
                     "title": "Radio",
                     "nav_path": "/t/category/channel-radio"
-                  }
-                ]
-              },
-              "access_policy": null,
-              "access_verdict": {
-                "allowed": true,
-                "reason": null
-              },
-              "template": "stream",
-              "content_rating": {
-                "name": "G",
-                "description": "No Restriction",
-                "min_age": 0
-              }
-            },
-            {
-              "id": "019efa45-db60-7ce1-98fe-6fd1abfcec5e",
-              "type": "live-tvs",
-              "object": "stream",
-              "slug": "peoples-radio",
-              "title": "Peoples Radio",
-              "description": "",
-              "label": null,
-              "nav_path": "/live-tvs/peoples-radio",
-              "starts_at": null,
-              "ends_at": null,
-              "access": {
-                "level": "free",
-                "label": "",
-                "options": [],
-                "summary": {
-                  "badge": null,
-                  "cta": "play",
-                  "price_from": null,
-                  "currency": null,
-                  "paths": []
-                }
-              },
-              "images": {
-                "thumbnail_url": "https://s3.aynaott.com/storage/ca13e9779e95dfb9990887efc48376a7",
-                "thumbnail_wide_url": null,
-                "poster_url": "https://s3.aynaott.com/storage/ef425cbcd957b403867ab83d7c5e869d",
-                "poster_wide_url": null,
-                "background_thumbnail_url": "https://s3.aynaott.com/storage/ca13e9779e95dfb9990887efc48376a7",
-                "background_poster_url": "https://s3.aynaott.com/storage/ef425cbcd957b403867ab83d7c5e869d",
-                "animated_poster_url": "https://s3.aynaott.com/storage/ef425cbcd957b403867ab83d7c5e869d",
-                "mnemonic_url": null,
-                "sprite_url": null
-              },
-              "stream": null,
-              "taxonomies": {
-                "category": [
-                  {
-                    "id": "019efa45-d50a-7661-9c5c-7f5a75abdcf6",
-                    "slug": "channel-radio",
-                    "title": "Radio",
-                    "nav_path": "/t/category/channel-radio"
-                  }
-                ]
-              },
-              "access_policy": null,
-              "access_verdict": {
-                "allowed": true,
-                "reason": null
-              },
-              "template": "stream",
-              "content_rating": {
-                "name": "G",
-                "description": "No Restriction",
-                "min_age": 0
-              }
-            },
-            {
-              "id": "019de785-3980-7029-a5ea-c1e27b34c6d7",
-              "type": "live-tvs",
-              "object": "stream",
-              "slug": "global-tv",
-              "title": "Global TV",
-              "description": " Global TV brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.",
-              "label": null,
-              "nav_path": "/live-tvs/global-tv",
-              "starts_at": null,
-              "ends_at": null,
-              "access": {
-                "level": "subscription",
-                "label": "Subscribe",
-                "options": [],
-                "summary": {
-                  "badge": "subscription",
-                  "cta": "subscribe",
-                  "price_from": 50,
-                  "currency": "BDT",
-                  "paths": [
-                    "subscription"
-                  ]
-                }
-              },
-              "images": {
-                "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e58bddfe000aa3e5df9f7c2e90416d90_playmist_global_tv_400x400.jpg",
-                "thumbnail_wide_url": null,
-                "poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e58bddfe000aa3e5df9f7c2e90416d90_playmist_global_tv_400x400.jpg",
-                "poster_wide_url": null,
-                "background_thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e58bddfe000aa3e5df9f7c2e90416d90_playmist_global_tv_400x400.jpg",
-                "background_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e58bddfe000aa3e5df9f7c2e90416d90_playmist_global_tv_400x400.jpg",
-                "animated_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e58bddfe000aa3e5df9f7c2e90416d90_playmist_global_tv_400x400.jpg",
-                "mnemonic_url": null,
-                "sprite_url": null
-              },
-              "stream": {
-                "url": "https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8",
-                "urls": null
-              },
-              "taxonomies": {
-                "category": [
-                  {
-                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
-                    "slug": "channel-channels",
-                    "title": "Channels",
-                    "nav_path": "/t/category/channel-channels"
-                  },
-                  {
-                    "id": "019efa45-d634-79d3-a14c-9be603ffdfbe",
-                    "slug": "channel-bangla",
-                    "title": "Bangla",
-                    "nav_path": "/t/category/channel-bangla"
-                  }
-                ]
-              },
-              "access_policy": null,
-              "access_verdict": {
-                "allowed": true,
-                "reason": null
-              },
-              "template": "stream",
-              "content_rating": {
-                "name": "G",
-                "description": "No Restriction",
-                "min_age": 0
-              }
-            },
-            {
-              "id": "019de785-398d-7a57-87df-bc4eea15b0a4",
-              "type": "live-tvs",
-              "object": "stream",
-              "slug": "btv-news",
-              "title": "BTV News",
-              "description": "BTV News brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.",
-              "label": null,
-              "nav_path": "/live-tvs/btv-news",
-              "starts_at": null,
-              "ends_at": null,
-              "access": {
-                "level": "subscription",
-                "label": "Subscribe",
-                "options": [],
-                "summary": {
-                  "badge": "subscription",
-                  "cta": "subscribe",
-                  "price_from": 50,
-                  "currency": "BDT",
-                  "paths": [
-                    "subscription"
-                  ]
-                }
-              },
-              "images": {
-                "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1b90aebe217ac437da23625feaba0b76_playmist_btv_news400x400.jpg",
-                "thumbnail_wide_url": null,
-                "poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1b90aebe217ac437da23625feaba0b76_playmist_btv_news400x400.jpg",
-                "poster_wide_url": null,
-                "background_thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1b90aebe217ac437da23625feaba0b76_playmist_btv_news400x400.jpg",
-                "background_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1b90aebe217ac437da23625feaba0b76_playmist_btv_news400x400.jpg",
-                "animated_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1b90aebe217ac437da23625feaba0b76_playmist_btv_news400x400.jpg",
-                "mnemonic_url": null,
-                "sprite_url": null
-              },
-              "stream": {
-                "url": "https://tvsen6.aynaott.com/tV8mB2zP7rX4kL1w/index.m3u8",
-                "urls": null
-              },
-              "taxonomies": {
-                "category": [
-                  {
-                    "id": "019efa45-d861-77b3-ba90-892c90ebf870",
-                    "slug": "channel-news",
-                    "title": "News",
-                    "nav_path": "/t/category/channel-news"
-                  },
-                  {
-                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
-                    "slug": "channel-channels",
-                    "title": "Channels",
-                    "nav_path": "/t/category/channel-channels"
-                  },
-                  {
-                    "id": "019efa45-d634-79d3-a14c-9be603ffdfbe",
-                    "slug": "channel-bangla",
-                    "title": "Bangla",
-                    "nav_path": "/t/category/channel-bangla"
                   }
                 ]
               },
@@ -4035,16 +4076,16 @@
               "taxonomies": {
                 "category": [
                   {
-                    "id": "019efa45-d84e-71b1-81c5-d2f32332ead6",
-                    "slug": "channel-kids",
-                    "title": "Kids",
-                    "nav_path": "/t/category/channel-kids"
-                  },
-                  {
                     "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
                     "slug": "channel-channels",
                     "title": "Channels",
                     "nav_path": "/t/category/channel-channels"
+                  },
+                  {
+                    "id": "019efa45-d84e-71b1-81c5-d2f32332ead6",
+                    "slug": "channel-kids",
+                    "title": "Kids",
+                    "nav_path": "/t/category/channel-kids"
                   }
                 ]
               },
@@ -4478,6 +4519,12 @@
               "taxonomies": {
                 "category": [
                   {
+                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
+                    "slug": "channel-channels",
+                    "title": "Channels",
+                    "nav_path": "/t/category/channel-channels"
+                  },
+                  {
                     "id": "019efa45-d6bb-7380-9abe-403a4051edbb",
                     "slug": "channel-hindi",
                     "title": "Hindi",
@@ -4488,12 +4535,6 @@
                     "slug": "channel-news",
                     "title": "News",
                     "nav_path": "/t/category/channel-news"
-                  },
-                  {
-                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
-                    "slug": "channel-channels",
-                    "title": "Channels",
-                    "nav_path": "/t/category/channel-channels"
                   }
                 ]
               },
@@ -4694,12 +4735,6 @@
               "taxonomies": {
                 "category": [
                   {
-                    "id": "019efa45-d6bb-7380-9abe-403a4051edbb",
-                    "slug": "channel-hindi",
-                    "title": "Hindi",
-                    "nav_path": "/t/category/channel-hindi"
-                  },
-                  {
                     "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
                     "slug": "channel-channels",
                     "title": "Channels",
@@ -4710,6 +4745,12 @@
                     "slug": "channel-news",
                     "title": "News",
                     "nav_path": "/t/category/channel-news"
+                  },
+                  {
+                    "id": "019efa45-d6bb-7380-9abe-403a4051edbb",
+                    "slug": "channel-hindi",
+                    "title": "Hindi",
+                    "nav_path": "/t/category/channel-hindi"
                   }
                 ]
               },
@@ -4836,6 +4877,12 @@
               "taxonomies": {
                 "category": [
                   {
+                    "id": "019efa45-d861-77b3-ba90-892c90ebf870",
+                    "slug": "channel-news",
+                    "title": "News",
+                    "nav_path": "/t/category/channel-news"
+                  },
+                  {
                     "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
                     "slug": "channel-channels",
                     "title": "Channels",
@@ -4846,12 +4893,6 @@
                     "slug": "channel-hindi",
                     "title": "Hindi",
                     "nav_path": "/t/category/channel-hindi"
-                  },
-                  {
-                    "id": "019efa45-d861-77b3-ba90-892c90ebf870",
-                    "slug": "channel-news",
-                    "title": "News",
-                    "nav_path": "/t/category/channel-news"
                   }
                 ]
               },
@@ -12033,7 +12074,7 @@
                 "sprite_url": null
               },
               "stream": {
-                "url": "https://tvsen7.aynaott.com/Sports1/index.m3u8",
+                "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8",
                 "urls": null
               },
               "taxonomies": {
