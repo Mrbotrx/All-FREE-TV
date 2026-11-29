@@ -43,6 +43,11 @@
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
+      "name": "Kids TV",
+      "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
+    },
+    {
       "name": "Moonbug Kids",
       "url": "https://moonbug-rokuus.amagi.tv/playlist.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
@@ -65,13 +70,13 @@
   ],
   "Movies": [
     {
-      "name": "Goldmines Movies",
-      "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
+      "name": "Hindi Movie Classic 24",
+      "url": "https://vods2.aynaott.com/hindimovies/index.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
-      "name": "Hindi Movie Classic 24",
-      "url": "https://vods2.aynaott.com/hindimovies/index.m3u8",
+      "name": "Khushboo",
+      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     }
   ],
@@ -141,16 +146,6 @@
   ],
   "Uncategorized": [
     {
-      "name": "9x Jalwa",
-      "url": "https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8",
-      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
-    },
-    {
-      "name": "9X Tashan",
-      "url": "https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8",
-      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
-    },
-    {
       "name": "ABN",
       "url": "https://mediaserver.abnvideos.com/streams/abnurdu.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
@@ -166,18 +161,8 @@
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
-      "name": "Bharat Samachar",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
-    },
-    {
       "name": "Channel 52",
       "url": "https://tvsen6.aynaott.com/channel52/index.m3u8",
-      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
-    },
-    {
-      "name": "CMAC TV",
-      "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
@@ -206,11 +191,6 @@
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
-      "name": "Goldmines Bollywood",
-      "url": "https://tvsen6.aynaott.com/55xNrLdf/index.m3u8",
-      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
-    },
-    {
       "name": "Hum TV",
       "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
@@ -236,8 +216,8 @@
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
-      "name": "Network 10",
-      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "name": "NEXUS TV",
+      "url": "https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
