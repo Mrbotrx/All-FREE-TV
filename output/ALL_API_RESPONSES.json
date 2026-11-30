@@ -977,16 +977,16 @@
               "taxonomies": {
                 "category": [
                   {
-                    "id": "019efa45-d874-73b1-8fbc-6f37e23c2789",
-                    "slug": "channel-sports",
-                    "title": "Sports",
-                    "nav_path": "/t/category/channel-sports"
-                  },
-                  {
                     "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
                     "slug": "channel-channels",
                     "title": "Channels",
                     "nav_path": "/t/category/channel-channels"
+                  },
+                  {
+                    "id": "019efa45-d874-73b1-8fbc-6f37e23c2789",
+                    "slug": "channel-sports",
+                    "title": "Sports",
+                    "nav_path": "/t/category/channel-sports"
                   }
                 ]
               },
@@ -2193,6 +2193,74 @@
           },
           "items": [
             {
+              "id": "019efa45-dee3-7460-a2d9-6add12132b2e",
+              "type": "live-tvs",
+              "object": "stream",
+              "slug": "zee-bangla-sonar",
+              "title": "Zee Bangla Sonar",
+              "description": null,
+              "label": null,
+              "nav_path": "/live-tvs/zee-bangla-sonar",
+              "starts_at": null,
+              "ends_at": null,
+              "access": {
+                "level": "subscription",
+                "label": "Subscribe",
+                "options": [],
+                "summary": {
+                  "badge": "subscription",
+                  "cta": "subscribe",
+                  "price_from": 50,
+                  "currency": "BDT",
+                  "paths": [
+                    "subscription"
+                  ]
+                }
+              },
+              "images": {
+                "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/1388170186b34ba8e86eb48111d369d8.jpg",
+                "thumbnail_wide_url": null,
+                "poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/ade6cccdbaf7da77ce6fc8d5a302a2a4.jpg",
+                "poster_wide_url": null,
+                "background_thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/1388170186b34ba8e86eb48111d369d8.jpg",
+                "background_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/ade6cccdbaf7da77ce6fc8d5a302a2a4.jpg",
+                "animated_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/ade6cccdbaf7da77ce6fc8d5a302a2a4.jpg",
+                "mnemonic_url": null,
+                "sprite_url": null
+              },
+              "stream": {
+                "url": "https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/ColorsHD.m3u8",
+                "urls": null
+              },
+              "taxonomies": {
+                "category": [
+                  {
+                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
+                    "slug": "channel-channels",
+                    "title": "Channels",
+                    "nav_path": "/t/category/channel-channels"
+                  },
+                  {
+                    "id": "019efa45-d621-7293-b51b-14889c34ed80",
+                    "slug": "channel-indian-bangla",
+                    "title": "Indian Bangla",
+                    "nav_path": "/t/category/channel-indian-bangla"
+                  }
+                ]
+              },
+              "access_policy": null,
+              "access_verdict": {
+                "allowed": true,
+                "reason": null
+              },
+              "template": "stream",
+              "content_rating": {
+                "name": "G",
+                "description": "No Restriction",
+                "min_age": 0
+              }
+            },
+            {
               "id": "019de785-39ad-7bd5-95f1-d0704eb7f985",
               "type": "live-tvs",
               "object": "stream",
@@ -2883,12 +2951,6 @@
               "taxonomies": {
                 "category": [
                   {
-                    "id": "019efa45-d861-77b3-ba90-892c90ebf870",
-                    "slug": "channel-news",
-                    "title": "News",
-                    "nav_path": "/t/category/channel-news"
-                  },
-                  {
                     "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
                     "slug": "channel-channels",
                     "title": "Channels",
@@ -2899,6 +2961,12 @@
                     "slug": "channel-bangla",
                     "title": "Bangla",
                     "nav_path": "/t/category/channel-bangla"
+                  },
+                  {
+                    "id": "019efa45-d861-77b3-ba90-892c90ebf870",
+                    "slug": "channel-news",
+                    "title": "News",
+                    "nav_path": "/t/category/channel-news"
                   }
                 ]
               },
@@ -3166,74 +3234,6 @@
                     "slug": "channel-radio",
                     "title": "Radio",
                     "nav_path": "/t/category/channel-radio"
-                  }
-                ]
-              },
-              "access_policy": null,
-              "access_verdict": {
-                "allowed": true,
-                "reason": null
-              },
-              "template": "stream",
-              "content_rating": {
-                "name": "G",
-                "description": "No Restriction",
-                "min_age": 0
-              }
-            },
-            {
-              "id": "019de785-39a3-74dd-8ef6-fbe0295e1222",
-              "type": "live-tvs",
-              "object": "stream",
-              "slug": "kolkata-tv",
-              "title": "kolkata TV",
-              "description": "kolkata TV brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.",
-              "label": null,
-              "nav_path": "/live-tvs/kolkata-tv",
-              "starts_at": null,
-              "ends_at": null,
-              "access": {
-                "level": "subscription",
-                "label": "Subscribe",
-                "options": [],
-                "summary": {
-                  "badge": "subscription",
-                  "cta": "subscribe",
-                  "price_from": 50,
-                  "currency": "BDT",
-                  "paths": [
-                    "subscription"
-                  ]
-                }
-              },
-              "images": {
-                "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_067234e427ca902620258631b762cea8_playmist_kolkata_tv_400x400.jpg",
-                "thumbnail_wide_url": null,
-                "poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_067234e427ca902620258631b762cea8_playmist_kolkata_tv_400x400.jpg",
-                "poster_wide_url": null,
-                "background_thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_067234e427ca902620258631b762cea8_playmist_kolkata_tv_400x400.jpg",
-                "background_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_067234e427ca902620258631b762cea8_playmist_kolkata_tv_400x400.jpg",
-                "animated_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_067234e427ca902620258631b762cea8_playmist_kolkata_tv_400x400.jpg",
-                "mnemonic_url": null,
-                "sprite_url": null
-              },
-              "stream": {
-                "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8",
-                "urls": null
-              },
-              "taxonomies": {
-                "category": [
-                  {
-                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
-                    "slug": "channel-channels",
-                    "title": "Channels",
-                    "nav_path": "/t/category/channel-channels"
-                  },
-                  {
-                    "id": "019efa45-d621-7293-b51b-14889c34ed80",
-                    "slug": "channel-indian-bangla",
-                    "title": "Indian Bangla",
-                    "nav_path": "/t/category/channel-indian-bangla"
                   }
                 ]
               },
@@ -3611,16 +3611,16 @@
               "taxonomies": {
                 "category": [
                   {
-                    "id": "019efa45-d84e-71b1-81c5-d2f32332ead6",
-                    "slug": "channel-kids",
-                    "title": "Kids",
-                    "nav_path": "/t/category/channel-kids"
-                  },
-                  {
                     "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
                     "slug": "channel-channels",
                     "title": "Channels",
                     "nav_path": "/t/category/channel-channels"
+                  },
+                  {
+                    "id": "019efa45-d84e-71b1-81c5-d2f32332ead6",
+                    "slug": "channel-kids",
+                    "title": "Kids",
+                    "nav_path": "/t/category/channel-kids"
                   }
                 ]
               },
@@ -4530,6 +4530,12 @@
               "taxonomies": {
                 "category": [
                   {
+                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
+                    "slug": "channel-channels",
+                    "title": "Channels",
+                    "nav_path": "/t/category/channel-channels"
+                  },
+                  {
                     "id": "019efa45-d6bb-7380-9abe-403a4051edbb",
                     "slug": "channel-hindi",
                     "title": "Hindi",
@@ -4540,12 +4546,6 @@
                     "slug": "channel-news",
                     "title": "News",
                     "nav_path": "/t/category/channel-news"
-                  },
-                  {
-                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
-                    "slug": "channel-channels",
-                    "title": "Channels",
-                    "nav_path": "/t/category/channel-channels"
                   }
                 ]
               },
@@ -4746,12 +4746,6 @@
               "taxonomies": {
                 "category": [
                   {
-                    "id": "019efa45-d6bb-7380-9abe-403a4051edbb",
-                    "slug": "channel-hindi",
-                    "title": "Hindi",
-                    "nav_path": "/t/category/channel-hindi"
-                  },
-                  {
                     "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
                     "slug": "channel-channels",
                     "title": "Channels",
@@ -4762,6 +4756,12 @@
                     "slug": "channel-news",
                     "title": "News",
                     "nav_path": "/t/category/channel-news"
+                  },
+                  {
+                    "id": "019efa45-d6bb-7380-9abe-403a4051edbb",
+                    "slug": "channel-hindi",
+                    "title": "Hindi",
+                    "nav_path": "/t/category/channel-hindi"
                   }
                 ]
               },
@@ -4888,6 +4888,12 @@
               "taxonomies": {
                 "category": [
                   {
+                    "id": "019efa45-d861-77b3-ba90-892c90ebf870",
+                    "slug": "channel-news",
+                    "title": "News",
+                    "nav_path": "/t/category/channel-news"
+                  },
+                  {
                     "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
                     "slug": "channel-channels",
                     "title": "Channels",
@@ -4898,12 +4904,6 @@
                     "slug": "channel-hindi",
                     "title": "Hindi",
                     "nav_path": "/t/category/channel-hindi"
-                  },
-                  {
-                    "id": "019efa45-d861-77b3-ba90-892c90ebf870",
-                    "slug": "channel-news",
-                    "title": "News",
-                    "nav_path": "/t/category/channel-news"
                   }
                 ]
               },
