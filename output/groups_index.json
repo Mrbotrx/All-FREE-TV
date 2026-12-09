@@ -26,6 +26,11 @@
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
+      "name": "Sangeet Bangla",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
+    },
+    {
       "name": "TV9 Bangla",
       "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
@@ -65,13 +70,13 @@
   ],
   "Movies": [
     {
-      "name": "Goldmines Movies",
-      "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
+      "name": "HBO 2",
+      "url": "https://tvsen3.aynaott.com/u3NjUrny/index.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
-      "name": "HBO 2",
-      "url": "https://tvsen3.aynaott.com/u3NjUrny/index.m3u8",
+      "name": "Hindi Movie Classic 24",
+      "url": "https://vods2.aynaott.com/hindimovies/index.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
@@ -84,6 +89,16 @@
     {
       "name": "BBC News",
       "url": "https://tvsen1.aynaott.com/shn6jGTk/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
+    },
+    {
+      "name": "DBC News",
+      "url": "https://tvsen6.aynaott.com/pF66Tkzxfnunutnusu/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
+    },
+    {
+      "name": "Jamuna TV",
+      "url": "https://tvsen6.aynaott.com/KGdZEdA7qzsdtjusdrjhadjhdh/index.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
@@ -101,6 +116,11 @@
     {
       "name": "Cricket Gold",
       "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
+    },
+    {
+      "name": "Marquee Sports Network",
+      "url": "https://tvsen6.aynaott.com/MSNetworkstjhhhrts/index.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
@@ -125,11 +145,6 @@
     }
   ],
   "Uncategorized": [
-    {
-      "name": "9x Jalwa",
-      "url": "https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8",
-      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
-    },
     {
       "name": "9X Tashan",
       "url": "https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8",
@@ -156,28 +171,13 @@
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
-      "name": "Asian TV",
-      "url": "https://tvsen6.aynaott.com/pKb5kxftjhdfhxdfh/index.m3u8",
-      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
-    },
-    {
       "name": "AXS",
       "url": "https://tvsen6.aynaott.com/axs/index.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
-      "name": "BTV CTG",
-      "url": "https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8",
-      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
-    },
-    {
-      "name": "Channel 24",
-      "url": "https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8",
-      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
-    },
-    {
-      "name": "CNBC TV",
-      "url": "https://tvsen6.aynaott.com/xdhsjujhxdjujzsrtu/index.m3u8",
+      "name": "Bharat Samachar",
+      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
@@ -231,6 +231,11 @@
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
+      "name": "Independent TV",
+      "url": "https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
+    },
+    {
       "name": "India Today",
       "url": "https://feeds.intoday.in/hltapps/api/master.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
@@ -263,6 +268,11 @@
     {
       "name": "OAN",
       "url": "https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8",
+      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
+    },
+    {
+      "name": "Pix 11",
+      "url": "https://tvsen6.aynaott.com/srbynsrusnsytsrytyt/index.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
