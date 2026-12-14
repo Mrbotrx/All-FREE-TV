@@ -18,26 +18,26 @@
     "category": "Entertainment"
   },
   {
-    "name": "Sportv",
-    "url": "https://tvsen7.aynaott.com/shagor-backup/index.m3u8",
-    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
-    "category": "Sports"
-  },
-  {
     "name": "Pitaara TV",
     "url": "https://tvsen6.aynaott.com/pitaara/index.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
     "category": "Uncategorized"
   },
   {
-    "name": "Willow TV",
-    "url": "https://tvsen7.aynaott.com/sdnrbyyyysdf/index.m3u8",
+    "name": "Willow Sports 2",
+    "url": "https://tvsen7.aynaott.com/sdruntsdryn/index.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
     "category": "Sports"
   },
   {
-    "name": "Willow Sports 2",
-    "url": "https://tvsen7.aynaott.com/sdruntsdryn/index.m3u8",
+    "name": "Sportv",
+    "url": "https://tvsen7.aynaott.com/shagor-backup/index.m3u8",
+    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
+    "category": "Sports"
+  },
+  {
+    "name": "Willow TV",
+    "url": "https://tvsen7.aynaott.com/sdnrbyyyysdf/index.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
     "category": "Sports"
   },
@@ -96,6 +96,12 @@
     "category": "Uncategorized"
   },
   {
+    "name": "Sadhna Prime News",
+    "url": "https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8",
+    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
+    "category": "News"
+  },
+  {
     "name": "Sky News Weather",
     "url": "https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
@@ -120,10 +126,22 @@
     "category": "Uncategorized"
   },
   {
+    "name": "Goldmines",
+    "url": "https://tvsen3.aynaott.com/VamXuQH8/index.m3u8",
+    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
+    "category": "Uncategorized"
+  },
+  {
     "name": "HBO",
     "url": "https://tvsen7.aynaott.com/hbo/index.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
     "category": "Movies"
+  },
+  {
+    "name": "9X Tashan",
+    "url": "https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8",
+    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
+    "category": "Uncategorized"
   },
   {
     "name": "B4U Hitz",
@@ -132,20 +150,20 @@
     "category": "Uncategorized"
   },
   {
-    "name": "HiDost",
-    "url": "https://tvsen6.aynaott.com/6XDrdRHa/index.m3u8",
+    "name": "Sangeet Bangla",
+    "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
-    "category": "Uncategorized"
+    "category": "Bangladesh"
   },
   {
-    "name": "BTV NATIONAL HD",
-    "url": "https://tvsen6.aynaott.com/opREbXLqJ2HFYPCXTJBa/index.m3u8",
+    "name": "Dubai Sports 1",
+    "url": "https://tvsen6.aynaott.com/dubaisports1/index.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
-    "category": "Uncategorized"
+    "category": "Sports"
   },
   {
-    "name": "Channel 52",
-    "url": "https://tvsen6.aynaott.com/channel52/index.m3u8",
+    "name": "And Pictures HD",
+    "url": "https://tvsen6.aynaott.com/andpictureshd/index.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
     "category": "Uncategorized"
   },
@@ -156,16 +174,22 @@
     "category": "Entertainment"
   },
   {
-    "name": "And Pictures HD",
-    "url": "https://tvsen6.aynaott.com/andpictureshd/index.m3u8",
+    "name": "BTV NATIONAL HD",
+    "url": "https://tvsen6.aynaott.com/opREbXLqJ2HFYPCXTJBa/index.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
     "category": "Uncategorized"
   },
   {
-    "name": "Dubai Sports 1",
-    "url": "https://tvsen6.aynaott.com/dubaisports1/index.m3u8",
+    "name": "HiDost",
+    "url": "https://tvsen6.aynaott.com/6XDrdRHa/index.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
-    "category": "Sports"
+    "category": "Uncategorized"
+  },
+  {
+    "name": "Channel 52",
+    "url": "https://tvsen6.aynaott.com/channel52/index.m3u8",
+    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
+    "category": "Uncategorized"
   },
   {
     "name": "More Then Sports TV",
@@ -180,14 +204,20 @@
     "category": "Uncategorized"
   },
   {
+    "name": "Afroturk TV",
+    "url": "https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8",
+    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
+    "category": "Uncategorized"
+  },
+  {
     "name": "Sony AATH",
     "url": "https://live20.bozztv.com/giatvplayout7/giatv-209611/index.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
     "category": "Entertainment"
   },
   {
-    "name": "Afroturk TV",
-    "url": "https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8",
+    "name": "And tv",
+    "url": "https://tvsen6.aynaott.com/AndTV/index.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
     "category": "Uncategorized"
   },
@@ -198,32 +228,8 @@
     "category": "Uncategorized"
   },
   {
-    "name": "And tv",
-    "url": "https://tvsen6.aynaott.com/AndTV/index.m3u8",
-    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
-    "category": "Uncategorized"
-  },
-  {
     "name": "Disney XD",
     "url": "https://tvsen5.aynaott.com/disneyxd/index.m3u8",
-    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
-    "category": "Kids"
-  },
-  {
-    "name": "Bein Sports 1",
-    "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8",
-    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
-    "category": "Sports"
-  },
-  {
-    "name": "Bleav Football",
-    "url": "https://linear-493.frequency.stream/dist/glewedtv/493/hls/master/playlist.m3u8",
-    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
-    "category": "Sports"
-  },
-  {
-    "name": "Kids Pang TV",
-    "url": "https://tvsen6.aynaott.com/KidsPrangTV/index.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
     "category": "Kids"
   },
@@ -232,6 +238,24 @@
     "url": "https://tvsen3.aynaott.com/jzT482XQ/index.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
     "category": "Uncategorized"
+  },
+  {
+    "name": "Bleav Football",
+    "url": "https://linear-493.frequency.stream/dist/glewedtv/493/hls/master/playlist.m3u8",
+    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
+    "category": "Sports"
+  },
+  {
+    "name": "Bein Sports 1",
+    "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8",
+    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
+    "category": "Sports"
+  },
+  {
+    "name": "Kids Pang TV",
+    "url": "https://tvsen6.aynaott.com/KidsPrangTV/index.m3u8",
+    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
+    "category": "Kids"
   },
   {
     "name": "Mastiii Music",
@@ -276,16 +300,16 @@
     "category": "Uncategorized"
   },
   {
-    "name": "Peace TV Bangla HD",
-    "url": "https://tvsen3.aynaott.com/RxGdpyu5/index.m3u8",
-    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
-    "category": "Bangladesh"
-  },
-  {
     "name": "Manoranjan Movies",
     "url": "https://tvsen6.aynaott.com/vhu6qz5N/index.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
     "category": "Movies"
+  },
+  {
+    "name": "Peace TV Bangla HD",
+    "url": "https://tvsen3.aynaott.com/RxGdpyu5/index.m3u8",
+    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
+    "category": "Bangladesh"
   },
   {
     "name": "Music India",
@@ -294,16 +318,16 @@
     "category": "Music"
   },
   {
-    "name": "Dhoom Music Bangla",
-    "url": "https://tvsen6.aynaott.com/dhoom/index.m3u8",
-    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
-    "category": "Music"
-  },
-  {
     "name": "9x Jhakaas",
     "url": "https://tvsen3.aynaott.com/zmcc2Yy4/index.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
     "category": "Uncategorized"
+  },
+  {
+    "name": "Dhoom Music Bangla",
+    "url": "https://tvsen6.aynaott.com/dhoom/index.m3u8",
+    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
+    "category": "Music"
   },
   {
     "name": "B4u Music",
@@ -330,15 +354,15 @@
     "category": "Bangladesh"
   },
   {
-    "name": "News Time Bangla",
-    "url": "https://tvsen6.aynaott.com/xjkX3euD/index.m3u8",
-    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
-    "category": "News"
-  },
-  {
     "name": "R Plus",
     "url": "https://tvsen6.aynaott.com/Xehy3ZqZ/index.m3u8",
     "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
     "category": "Uncategorized"
+  },
+  {
+    "name": "News Time Bangla",
+    "url": "https://tvsen6.aynaott.com/xjkX3euD/index.m3u8",
+    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
+    "category": "News"
   }
 ]
