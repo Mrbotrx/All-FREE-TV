@@ -51,6 +51,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-11-05/images_868f4d3f6f0045f3563707cd0187548f_playmist_hum_tv_logo.jpg",
                 "thumbnail_wide_url": null,
@@ -113,6 +115,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_b682a582e7041a8083aa53cefbe9546e_playmist_willow_sports_2.jpg",
                 "thumbnail_wide_url": null,
@@ -193,6 +197,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-06/images_6b43965cf8ff9e05973fde793d1ba4d2_playmist_sportv_logo_png_seeklogo_424355.png",
                 "thumbnail_wide_url": null,
@@ -267,6 +273,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-26/images_9b7bab426198d5e39dea4b494cad717b_playmist_channel52.jpg",
                 "thumbnail_wide_url": null,
@@ -335,6 +343,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-08/images_b29360e9b3bf9d3ce34bd67d06d7c004_playmist_and_pictures_hd_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -403,6 +413,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-08/images_28f8e70cb65b77b00b911acfcbb43568_playmist_pitaara_tv400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -471,6 +483,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-08/images_9db50b3bbf28a42f76b50d120b2e1db0_playmist_amc_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -545,6 +559,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-04/images_862392731195f9182c5aa9f813bbb712_playmist_hidost_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -613,6 +629,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-04/images_5d61a8692dfaff7064d04ea23765cda0_playmist_colors_bangla_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -681,6 +699,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_4ff2f8e87d71747b70ab273686c9df9a_playmist_atn_bangla_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -749,6 +769,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_178fd67f7c1b0e4143333962bc7600e7_playmist_dubai_sports_2_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -823,6 +845,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/e190f393ddda707426d58a0f295bd7cd.jpg",
                 "thumbnail_wide_url": null,
@@ -841,16 +865,16 @@
               "taxonomies": {
                 "category": [
                   {
-                    "id": "019efa45-d874-73b1-8fbc-6f37e23c2789",
-                    "slug": "channel-sports",
-                    "title": "Sports",
-                    "nav_path": "/t/category/channel-sports"
-                  },
-                  {
                     "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
                     "slug": "channel-channels",
                     "title": "Channels",
                     "nav_path": "/t/category/channel-channels"
+                  },
+                  {
+                    "id": "019efa45-d874-73b1-8fbc-6f37e23c2789",
+                    "slug": "channel-sports",
+                    "title": "Sports",
+                    "nav_path": "/t/category/channel-sports"
                   }
                 ]
               },
@@ -891,6 +915,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/d59971a29af79ba0f40aff4c18d29aae.jpg",
                 "thumbnail_wide_url": null,
@@ -909,16 +935,16 @@
               "taxonomies": {
                 "category": [
                   {
-                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
-                    "slug": "channel-channels",
-                    "title": "Channels",
-                    "nav_path": "/t/category/channel-channels"
-                  },
-                  {
                     "id": "019efa45-d874-73b1-8fbc-6f37e23c2789",
                     "slug": "channel-sports",
                     "title": "Sports",
                     "nav_path": "/t/category/channel-sports"
+                  },
+                  {
+                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
+                    "slug": "channel-channels",
+                    "title": "Channels",
+                    "nav_path": "/t/category/channel-channels"
                   }
                 ]
               },
@@ -959,6 +985,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/3ce4f626598fec3837ba3f590e34005d.jpg",
                 "thumbnail_wide_url": null,
@@ -1027,6 +1055,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/c32c347d7b31cb064ccae43eb331ec94.jpg",
                 "thumbnail_wide_url": null,
@@ -1119,6 +1149,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_067234e427ca902620258631b762cea8_playmist_kolkata_tv_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -1187,6 +1219,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_d42ab13fe207d824670f04d717bfd88b_playmist_mbein_sports_m.jpg",
                 "thumbnail_wide_url": null,
@@ -1255,6 +1289,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_d5f21c410f16519379a4ca7f1c4a14f5_playmist_zoom_tv400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -1323,6 +1359,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/1388170186b34ba8e86eb48111d369d8.jpg",
                 "thumbnail_wide_url": null,
@@ -1391,6 +1429,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_281d2359842d306ac384314f30059648_playmist_zee_24_ghanta_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -1459,6 +1499,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_e8cc865d910abad00a75ef72c8247262_playmist_ytv400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -1527,6 +1569,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e38c97217aa2b9b08475963910ec7e53_playmist_xtrem_sports400x400.png",
                 "thumbnail_wide_url": null,
@@ -1595,6 +1639,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_ac6813356117e23244894d632de90fe9_playmist_world_war_tv.jpg",
                 "thumbnail_wide_url": null,
@@ -1669,6 +1715,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b9fc46d9adae5042068be4f4bc63cd04_playmist_world_muzzik400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -1743,6 +1791,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_af4d270a6fc7246b2dc185399cce7dbd_playmist_wion_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -1817,6 +1867,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -1891,6 +1943,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_b682a582e7041a8083aa53cefbe9546e_playmist_willow_sports_2.jpg",
                 "thumbnail_wide_url": null,
@@ -1971,6 +2025,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_aa21af3895b9d45aab5b8b41517ad1f7_playmist_wild_tv.jpg",
                 "thumbnail_wide_url": null,
@@ -2039,6 +2095,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_12ff352e97642f2042f8e88a93eca33d_playmist_weather_spy400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -2119,6 +2177,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_48a2f0e255841fe6c7d77b642dd9a9b1_playmist_vtv_usa_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -2193,6 +2253,152 @@
           },
           "items": [
             {
+              "id": "019de785-3941-7ff1-a7e5-67c5887e9142",
+              "type": "live-tvs",
+              "object": "stream",
+              "slug": "ekattor-tv",
+              "title": "Ekattor TV",
+              "description": "Test description for the test live tv",
+              "label": null,
+              "nav_path": "/live-tvs/ekattor-tv",
+              "starts_at": null,
+              "ends_at": null,
+              "access": {
+                "level": "subscription",
+                "label": "Subscribe",
+                "options": [],
+                "summary": {
+                  "badge": "subscription",
+                  "cta": "subscribe",
+                  "price_from": 50,
+                  "currency": "BDT",
+                  "paths": [
+                    "subscription"
+                  ]
+                }
+              },
+              "leaving_soon_until": null,
+              "presentation": null,
+              "images": {
+                "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d5ddbbec6b7919b1003233819616e19b_playmist_ekattor_tv_400x400.jpg",
+                "thumbnail_wide_url": null,
+                "poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d5ddbbec6b7919b1003233819616e19b_playmist_ekattor_tv_400x400.jpg",
+                "poster_wide_url": null,
+                "background_thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d5ddbbec6b7919b1003233819616e19b_playmist_ekattor_tv_400x400.jpg",
+                "background_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d5ddbbec6b7919b1003233819616e19b_playmist_ekattor_tv_400x400.jpg",
+                "animated_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d5ddbbec6b7919b1003233819616e19b_playmist_ekattor_tv_400x400.jpg",
+                "mnemonic_url": null,
+                "sprite_url": null
+              },
+              "stream": {
+                "url": "https://tvsen6.aynaott.com/EWDrV5QskaAdf/index.m3u8",
+                "urls": null
+              },
+              "taxonomies": {
+                "category": [
+                  {
+                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
+                    "slug": "channel-channels",
+                    "title": "Channels",
+                    "nav_path": "/t/category/channel-channels"
+                  },
+                  {
+                    "id": "019efa45-d634-79d3-a14c-9be603ffdfbe",
+                    "slug": "channel-bangla",
+                    "title": "Bangla",
+                    "nav_path": "/t/category/channel-bangla"
+                  },
+                  {
+                    "id": "019efa45-d861-77b3-ba90-892c90ebf870",
+                    "slug": "channel-news",
+                    "title": "News",
+                    "nav_path": "/t/category/channel-news"
+                  }
+                ]
+              },
+              "access_policy": null,
+              "access_verdict": {
+                "allowed": true,
+                "reason": null
+              },
+              "template": "stream",
+              "content_rating": {
+                "name": "G",
+                "description": "No Restriction",
+                "min_age": 0
+              }
+            },
+            {
+              "id": "019de785-3955-7c15-983a-4bc06362816a",
+              "type": "live-tvs",
+              "object": "stream",
+              "slug": "ntv",
+              "title": "NTV",
+              "description": "NTV brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.\n",
+              "label": null,
+              "nav_path": "/live-tvs/ntv",
+              "starts_at": null,
+              "ends_at": null,
+              "access": {
+                "level": "subscription",
+                "label": "Subscribe",
+                "options": [],
+                "summary": {
+                  "badge": "subscription",
+                  "cta": "subscribe",
+                  "price_from": 50,
+                  "currency": "BDT",
+                  "paths": [
+                    "subscription"
+                  ]
+                }
+              },
+              "leaving_soon_until": null,
+              "presentation": null,
+              "images": {
+                "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
+                "thumbnail_wide_url": null,
+                "poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
+                "poster_wide_url": null,
+                "background_thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
+                "background_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
+                "animated_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
+                "mnemonic_url": null,
+                "sprite_url": null
+              },
+              "stream": {
+                "url": "https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8",
+                "urls": null
+              },
+              "taxonomies": {
+                "category": [
+                  {
+                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
+                    "slug": "channel-channels",
+                    "title": "Channels",
+                    "nav_path": "/t/category/channel-channels"
+                  },
+                  {
+                    "id": "019efa45-d634-79d3-a14c-9be603ffdfbe",
+                    "slug": "channel-bangla",
+                    "title": "Bangla",
+                    "nav_path": "/t/category/channel-bangla"
+                  }
+                ]
+              },
+              "access_policy": null,
+              "access_verdict": {
+                "allowed": true,
+                "reason": null
+              },
+              "template": "stream",
+              "content_rating": {
+                "name": "G",
+                "description": "No Restriction",
+                "min_age": 0
+              }
+            },
+            {
               "id": "019de785-39b9-7313-8fe1-ced68786a50b",
               "type": "live-tvs",
               "object": "stream",
@@ -2217,6 +2423,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -2291,6 +2499,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_f38ba3f3f90338a11e3004e52cf804af_playmist_dbc_news_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -2365,6 +2575,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4c788f2e0bc6f83a4fdde6022843368a_playmist_atn_news_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -2439,6 +2651,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_4af9a282522f487a6ed41692f99baad6_playmist_tnt_sports_1400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -2507,6 +2721,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_053d8306bf2a107696349e9a93083e6b_playmist_travel_channel_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -2525,6 +2741,12 @@
               "taxonomies": {
                 "category": [
                   {
+                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
+                    "slug": "channel-channels",
+                    "title": "Channels",
+                    "nav_path": "/t/category/channel-channels"
+                  },
+                  {
                     "id": "019efa45-d83b-7341-aa77-0ec93e06b9c3",
                     "slug": "channel-english",
                     "title": "English",
@@ -2535,12 +2757,6 @@
                     "slug": "channel-documentary",
                     "title": "Documentary",
                     "nav_path": "/t/category/channel-documentary"
-                  },
-                  {
-                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
-                    "slug": "channel-channels",
-                    "title": "Channels",
-                    "nav_path": "/t/category/channel-channels"
                   }
                 ]
               },
@@ -2581,6 +2797,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_7c9578433e8f6ab63736a08edef56644_playmist_tlc_hd_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -2649,6 +2867,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_fd05780c80bb076f35db9e243ee2d5f7_playmist_fox_5_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -2723,6 +2943,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-08/images_9db50b3bbf28a42f76b50d120b2e1db0_playmist_amc_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -2797,6 +3019,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-20/images_d165c628a0db9286da3914ca916a4971_playmist_tsn_1400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -2865,6 +3089,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_fc0d1242765efd4c1494fbfe4ff65c7a_playmist_enter_10_bangla400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -2933,6 +3159,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -3019,6 +3247,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_6b500d2d4c6979f37f2854565a68bcf0_playmist_sony_aath_logowine.jpg",
                 "thumbnail_wide_url": null,
@@ -3087,6 +3317,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "https://s3.aynaott.com/storage/d60be6284234186c03d07a4ad176bcb4",
                 "thumbnail_wide_url": null,
@@ -3115,154 +3347,6 @@
                     "slug": "channel-channels",
                     "title": "Channels",
                     "nav_path": "/t/category/channel-channels"
-                  }
-                ]
-              },
-              "access_policy": null,
-              "access_verdict": {
-                "allowed": true,
-                "reason": null
-              },
-              "template": "stream",
-              "content_rating": {
-                "name": "G",
-                "description": "No Restriction",
-                "min_age": 0
-              }
-            },
-            {
-              "id": "019de785-3b6b-7874-988b-5d148182b02d",
-              "type": "live-tvs",
-              "object": "stream",
-              "slug": "hindi-movie-classic-24",
-              "title": "Hindi Movie Classic 24",
-              "description": "Hindi Movie Classic 24 brings you the best in entertainment, news, and informative programs for viewers of all ages, anytime, anywhere.",
-              "label": null,
-              "nav_path": "/live-tvs/hindi-movie-classic-24",
-              "starts_at": null,
-              "ends_at": null,
-              "access": {
-                "level": "subscription",
-                "label": "Subscribe",
-                "options": [],
-                "summary": {
-                  "badge": "subscription",
-                  "cta": "subscribe",
-                  "price_from": 50,
-                  "currency": "BDT",
-                  "paths": [
-                    "subscription"
-                  ]
-                }
-              },
-              "images": {
-                "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_af0da7926606216768d48d2189e3e12c_playmist_hindi_movie_classic_24.jpg",
-                "thumbnail_wide_url": null,
-                "poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_af0da7926606216768d48d2189e3e12c_playmist_hindi_movie_classic_24.jpg",
-                "poster_wide_url": null,
-                "background_thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_af0da7926606216768d48d2189e3e12c_playmist_hindi_movie_classic_24.jpg",
-                "background_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_af0da7926606216768d48d2189e3e12c_playmist_hindi_movie_classic_24.jpg",
-                "animated_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_af0da7926606216768d48d2189e3e12c_playmist_hindi_movie_classic_24.jpg",
-                "mnemonic_url": null,
-                "sprite_url": null
-              },
-              "stream": {
-                "url": "https://vods2.aynaott.com/hindimovies/index.m3u8",
-                "urls": null
-              },
-              "taxonomies": {
-                "category": [
-                  {
-                    "id": "019efa45-d7e9-70d0-a997-240021c09cee",
-                    "slug": "channel-movie",
-                    "title": "Movie",
-                    "nav_path": "/t/category/channel-movie"
-                  },
-                  {
-                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
-                    "slug": "channel-channels",
-                    "title": "Channels",
-                    "nav_path": "/t/category/channel-channels"
-                  },
-                  {
-                    "id": "019efa45-d6bb-7380-9abe-403a4051edbb",
-                    "slug": "channel-hindi",
-                    "title": "Hindi",
-                    "nav_path": "/t/category/channel-hindi"
-                  }
-                ]
-              },
-              "access_policy": null,
-              "access_verdict": {
-                "allowed": true,
-                "reason": null
-              },
-              "template": "stream",
-              "content_rating": {
-                "name": "G",
-                "description": "No Restriction",
-                "min_age": 0
-              }
-            },
-            {
-              "id": "019de785-393f-770a-ab0d-525a2d2a00dc",
-              "type": "live-tvs",
-              "object": "stream",
-              "slug": "somoy-tv",
-              "title": "Somoy TV",
-              "description": "Test description for the test live tv",
-              "label": null,
-              "nav_path": "/live-tvs/somoy-tv",
-              "starts_at": null,
-              "ends_at": null,
-              "access": {
-                "level": "subscription",
-                "label": "Subscribe",
-                "options": [],
-                "summary": {
-                  "badge": "subscription",
-                  "cta": "subscribe",
-                  "price_from": 50,
-                  "currency": "BDT",
-                  "paths": [
-                    "subscription"
-                  ]
-                }
-              },
-              "images": {
-                "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-04-06/images_9ba1cf96ea84cab5ce889111a44e7981_playmist_somoy_news_tv400x400.jpg",
-                "thumbnail_wide_url": null,
-                "poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-04-06/images_9ba1cf96ea84cab5ce889111a44e7981_playmist_somoy_news_tv400x400.jpg",
-                "poster_wide_url": null,
-                "background_thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-04-06/images_9ba1cf96ea84cab5ce889111a44e7981_playmist_somoy_news_tv400x400.jpg",
-                "background_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-04-06/images_9ba1cf96ea84cab5ce889111a44e7981_playmist_somoy_news_tv400x400.jpg",
-                "animated_poster_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-04-06/images_9ba1cf96ea84cab5ce889111a44e7981_playmist_somoy_news_tv400x400.jpg",
-                "mnemonic_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-04-06/images_9ba1cf96ea84cab5ce889111a44e7981_playmist_somoy_news_tv400x400.jpg",
-                "sprite_url": null
-              },
-              "stream": {
-                "url": "https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8",
-                "urls": null
-              },
-              "taxonomies": {
-                "category": [
-                  {
-                    "id": "019efa45-d861-77b3-ba90-892c90ebf870",
-                    "slug": "channel-news",
-                    "title": "News",
-                    "nav_path": "/t/category/channel-news"
-                  },
-                  {
-                    "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
-                    "slug": "channel-channels",
-                    "title": "Channels",
-                    "nav_path": "/t/category/channel-channels"
-                  },
-                  {
-                    "id": "019efa45-d634-79d3-a14c-9be603ffdfbe",
-                    "slug": "channel-bangla",
-                    "title": "Bangla",
-                    "nav_path": "/t/category/channel-bangla"
                   }
                 ]
               },
@@ -3350,6 +3434,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_ab1b8e6f265620cd2720adc23bd2ba0e_playmist_pbs_kids_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -3418,6 +3504,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_fbef127efb1f4148d2730e59a78a9662_playmist_tvcarib_kids_teens400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -3486,6 +3574,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_a183518a2fa3c3364313a8d04ff2feb4_playmist_pbs_kids_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -3554,6 +3644,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_5a86cf863e55540bcff12372d6c5909b_playmist_family_jr_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -3622,6 +3714,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_ea86bedcc4f35a5855683f064d311b67_playmist_teen_nick_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -3690,6 +3784,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_92666995d4995d2bb46b92598d2b3e48_playmist_disney_channel_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -3758,6 +3854,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_f02de913e3592f951e728234f2bef434_playmist_disney_xd_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -3826,6 +3924,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_2df08c319ac7e461f3544ff1e9f5bfae_playmist_discovery_family_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -3894,6 +3994,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_57e943dc61890a17ae5c26ac1d8a5f26_playmist_sky_cinema_animation_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -3962,6 +4064,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "https://s3.aynaott.com/storage/dc654c62fa2f2cd754894ebc9353da9c",
                 "thumbnail_wide_url": null,
@@ -4030,6 +4134,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_4be00646d9e8f7a973d43b52166407ff_playmist_moonbug_kids400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -4098,6 +4204,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_42d248089af768d78ab12e716c674e77_playmist_3abn_kids.jpg",
                 "thumbnail_wide_url": null,
@@ -4166,6 +4274,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "https://s3.aynaott.com/storage/31957d5960d3a36d8f9ca4d5a56eee96",
                 "thumbnail_wide_url": null,
@@ -4234,6 +4344,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/17ba4c8d03335c590b01e900ba1d3a9a.jpg",
                 "thumbnail_wide_url": null,
@@ -4342,6 +4454,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-08/images_b29360e9b3bf9d3ce34bd67d06d7c004_playmist_and_pictures_hd_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -4410,6 +4524,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-04/images_862392731195f9182c5aa9f813bbb712_playmist_hidost_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -4478,6 +4594,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_845fa61e4b31dbf35e442cd6037ed2e6_playmist_and_tv.jpg",
                 "thumbnail_wide_url": null,
@@ -4544,6 +4662,8 @@
                   "paths": []
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/456de8974d027b7dda3fc423929f5dec.jpg",
                 "thumbnail_wide_url": null,
@@ -4615,6 +4735,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_af0da7926606216768d48d2189e3e12c_playmist_hindi_movie_classic_24.jpg",
                 "thumbnail_wide_url": null,
@@ -4689,6 +4811,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_d5f21c410f16519379a4ca7f1c4a14f5_playmist_zoom_tv400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -4757,6 +4881,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_c7e1c6e2ec548dee61a1a754955b76e1_playmist_india_today400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -4831,6 +4957,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_523e2066fb11ded3d8340292d0082138_playmist_and_pictures_hd_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -4899,6 +5027,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_3f07da3fcbcf0b957c04c18d17bd612b_playmist_hindi_khabar_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -4973,6 +5103,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_8d3cb234ca19c06362008bee49b854d7_playmist_mastiii_music_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -5047,6 +5179,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_320caef1d7d4c16d902ae73584767638_playmist_9x_jalwa_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -5121,6 +5255,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_665747d089b71dd7f26eb503b51abfed_playmist_9xm_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -5195,6 +5331,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_86e9d3e52b45d2bb9c321b8168aa01e9_playmist_anb_news_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -5269,6 +5407,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_ad482966b8ccc41fc9bd98dd9382ff0d_playmist_sadhna_prime_news_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -5343,6 +5483,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_d52623f16135dea6bd76f7bdacd4b886_playmist_bharat_samachar_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -5441,6 +5583,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-08/images_28f8e70cb65b77b00b911acfcbb43568_playmist_pitaara_tv400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -5509,6 +5653,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-08/images_9db50b3bbf28a42f76b50d120b2e1db0_playmist_amc_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -5583,6 +5729,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_bea6d56aa19a59e2bc272736880a97f3_playmist_bbc_news_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -5657,6 +5805,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_8610a5f1c975ccf85e23a6077de2f1f2_playmist_abn.jpg",
                 "thumbnail_wide_url": null,
@@ -5729,6 +5879,8 @@
                   "paths": []
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/c5fd881d11a213c415e1b6b1675ff689.jpg",
                 "thumbnail_wide_url": null,
@@ -5794,6 +5946,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_535399f1d6f11a7f9e501b4db33e2d0c_playmist_adventure_earth.jpg",
                 "thumbnail_wide_url": null,
@@ -5862,6 +6016,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_e8d396ba6ceb67ea33eedd2060880807_playmist_oan_sports_logo400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -5936,6 +6092,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_790f38211d0c5efaa8f792145e5dc383_playmist_cmac_tv400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -6004,6 +6162,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_ac6813356117e23244894d632de90fe9_playmist_world_war_tv.jpg",
                 "thumbnail_wide_url": null,
@@ -6078,6 +6238,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b9fc46d9adae5042068be4f4bc63cd04_playmist_world_muzzik400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -6152,6 +6314,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_aa21af3895b9d45aab5b8b41517ad1f7_playmist_wild_tv.jpg",
                 "thumbnail_wide_url": null,
@@ -6220,6 +6384,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5196b31badd89d9bba61ff57c49fb73b_playmist_travel_xp400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -6294,6 +6460,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_c6a3d7e8d5ba4bd874a958a0c6f16e8e_playmist_fox_weather400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -6374,6 +6542,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_a220fac6da08a832112ea4603c9a3c33_playmist_accu_weather_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -6454,6 +6624,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_c9929be9ffadd600f20e2d1c4fd26b95_playmist_sky_news_weather400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -6558,6 +6730,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b8b896039b6eb685a11aab0b7b4a33d3_playmist_madani_tv_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -6632,6 +6806,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/bd701c683948a2e3ab1ca46d9e5e0b76.jpg",
                 "thumbnail_wide_url": null,
@@ -6700,6 +6876,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_61c8b190119b0d1adbfde37c4b521043_playmist_deen_tv_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -6768,6 +6946,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_ba5c1233618589587536727ce37199a2_playmist_sunnah_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -6836,6 +7016,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_8546ba7af9854adaeb7f7b4d9ee36019_playmist_channel_win_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -6904,6 +7086,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_2b834d3ec5f27714e6bee18647528e0a_playmist_eman_channel_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -6972,6 +7156,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_17ed47c6328295747a22ccdc939f9f0c_playmist_quran_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -7040,6 +7226,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_55fa6cf36df126454996a9e4cf7f8e85_playmist_peace_tv_bangla_hd_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -7114,6 +7302,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_1e415d048ff6a503320fe9e8cb703345_playmist_iqra_bangla_tv_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -7188,6 +7378,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_04fcc2bbcd3f26e7ce92bafd7edb339c_playmist_rtv_islam.jpg",
                 "thumbnail_wide_url": null,
@@ -7256,6 +7448,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_bf2a332556cb4c5da9861e7b981aac1d_playmist_islam.jpg",
                 "thumbnail_wide_url": null,
@@ -7348,6 +7542,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_12ff352e97642f2042f8e88a93eca33d_playmist_weather_spy400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -7428,6 +7624,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_c6a3d7e8d5ba4bd874a958a0c6f16e8e_playmist_fox_weather400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -7508,6 +7706,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_c9929be9ffadd600f20e2d1c4fd26b95_playmist_sky_news_weather400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -7588,6 +7788,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_efeb6a966b36ef807b0aa9bfd5229360_playmist_discover_pikstan.jpg",
                 "thumbnail_wide_url": null,
@@ -7662,6 +7864,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_a220fac6da08a832112ea4603c9a3c33_playmist_accu_weather_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -7766,6 +7970,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_af0da7926606216768d48d2189e3e12c_playmist_hindi_movie_classic_24.jpg",
                 "thumbnail_wide_url": null,
@@ -7840,6 +8046,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_fa199bbc64f6fb27edca5b1205217dce_playmist_manoranjan_movies_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -7914,6 +8122,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_2e95a01c1a6b96b71670420cfd9d8cbc_playmist_hbo_2400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -7988,6 +8198,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_c5adf129be936d1f292d53f697e9e4ef_playmist_hbo400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -8062,6 +8274,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_f102735d68ece1e00316c6187b9ad340_playmist_goldmines_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -8136,6 +8350,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_3f22715a97b25bb49be73ed06edcabef_playmist_goldmines_movies_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -8210,6 +8426,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/11e8e13a9149c40a88859cdc0fd5f6c3.jpg",
                 "thumbnail_wide_url": null,
@@ -8324,6 +8542,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b9fc46d9adae5042068be4f4bc63cd04_playmist_world_muzzik400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -8398,6 +8618,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_4a5a35509a848a2c3da5b213baff54b0_playmist_9x_tashan_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -8472,6 +8694,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_320caef1d7d4c16d902ae73584767638_playmist_9x_jalwa_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -8546,6 +8770,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_8d3cb234ca19c06362008bee49b854d7_playmist_mastiii_music_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -8620,6 +8846,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_293d590e382ae09a9d8028c4c56d4ee3_playmist_music_india_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -8694,6 +8922,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_665747d089b71dd7f26eb503b51abfed_playmist_9xm_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -8768,6 +8998,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_85748078beef72409b728a4d01e37696_playmist_9x_jhakaas_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -8842,6 +9074,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_308780d623c52c9b477206d44a374ff3_playmist_dhoom_music_bangla_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -8916,6 +9150,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_9cba0e4a98d7a55986c6b194441ac753_playmist_b4u_hitz_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -8990,6 +9226,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_68b8c3bbc8b629bbc2c00880b4546d74_playmist_sangeet_bangla400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -9064,6 +9302,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_609415ab80bb07335a70905f89257bb0_playmist_b4u_music_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -9162,6 +9402,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_ac6813356117e23244894d632de90fe9_playmist_world_war_tv.jpg",
                 "thumbnail_wide_url": null,
@@ -9236,6 +9478,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5196b31badd89d9bba61ff57c49fb73b_playmist_travel_xp400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -9310,6 +9554,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_efeb6a966b36ef807b0aa9bfd5229360_playmist_discover_pikstan.jpg",
                 "thumbnail_wide_url": null,
@@ -9384,6 +9630,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_99873e9c7dfcfc8c5f5e7ee1874b7f91_playmist_cgtn_documentary_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -9458,6 +9706,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_053d8306bf2a107696349e9a93083e6b_playmist_travel_channel_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -9556,6 +9806,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_19592dbb4ffcc259b63e2508c91dc065_playmist_afroturk_tv_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -9739,6 +9991,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_ec64adf4b1ed1539485f005a4eeb4ad5_playmist_geo_ent400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -9831,6 +10085,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_e8d396ba6ceb67ea33eedd2060880807_playmist_oan_sports_logo400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -9929,6 +10185,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-04/images_5d61a8692dfaff7064d04ea23765cda0_playmist_colors_bangla_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -9997,6 +10255,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_7aa9bc44972d65d5a8c822d3927652f7_playmist_rongeen_tv_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -10065,6 +10325,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_9cd5e0424aa0759556a829aa36fd4121_playmist_dd_bangla400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -10133,6 +10395,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_fc0d1242765efd4c1494fbfe4ff65c7a_playmist_enter_10_bangla400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -10201,6 +10465,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/1388170186b34ba8e86eb48111d369d8.jpg",
                 "thumbnail_wide_url": null,
@@ -10269,6 +10535,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_6b500d2d4c6979f37f2854565a68bcf0_playmist_sony_aath_logowine.jpg",
                 "thumbnail_wide_url": null,
@@ -10337,6 +10605,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_308780d623c52c9b477206d44a374ff3_playmist_dhoom_music_bangla_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -10411,6 +10681,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1544964341f4ed337430057b9634b1ad_playmist_khushboo_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -10479,6 +10751,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4c08302f7fbe506a998e74c89fcf08ac_playmist_tv9_bangla_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -10547,6 +10821,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_35e8912e73d3759eb0f9e21a815d1a80_playmist_network_10_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -10615,6 +10891,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_281d2359842d306ac384314f30059648_playmist_zee_24_ghanta_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -10683,6 +10961,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_45a1af747f3728954d1e83ab457d8e53_playmist_republic_bangla_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -10751,6 +11031,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_ffb6c3be0674cf2d59f66c78d4da5b9a_playmist_news_time_bangla_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -10819,6 +11101,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_0ec7deccac559ad2e22206dae03454e1_playmist_r_plus_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -10887,6 +11171,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_68b8c3bbc8b629bbc2c00880b4546d74_playmist_sangeet_bangla400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -11022,6 +11308,8 @@
                   "paths": []
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "https://s3.aynaott.com/storage/ca13e9779e95dfb9990887efc48376a7",
                 "thumbnail_wide_url": null,
@@ -11079,6 +11367,8 @@
                   "paths": []
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "https://s3.aynaott.com/storage/65fe806ed3cd5b20e44e3fefc219ecea",
                 "thumbnail_wide_url": null,
@@ -11136,6 +11426,8 @@
                   "paths": []
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "https://s3.aynaott.com/storage/650ac208736099c5a0906204c6fa0b15",
                 "thumbnail_wide_url": null,
@@ -11193,6 +11485,8 @@
                   "paths": []
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "https://s3.aynaott.com/storage/21eb21293a67fd9a153ae225558992e3",
                 "thumbnail_wide_url": null,
@@ -11250,6 +11544,8 @@
                   "paths": []
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "https://s3.aynaott.com/storage/d5f888d8aaa7d20304f02de8116e8b02",
                 "thumbnail_wide_url": null,
@@ -11307,6 +11603,8 @@
                   "paths": []
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "https://s3.aynaott.com/storage/4df4f9ef1ab8a3370c82a51f9f372529",
                 "thumbnail_wide_url": null,
@@ -11390,6 +11688,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-06/images_6b43965cf8ff9e05973fde793d1ba4d2_playmist_sportv_logo_png_seeklogo_424355.png",
                 "thumbnail_wide_url": null,
@@ -11464,6 +11764,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_02eb54f07cbc8c01db3c545aca60d37c_playmist_4g.jpg",
                 "thumbnail_wide_url": null,
@@ -11536,6 +11838,8 @@
                   "paths": []
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_c3b7a42d7ce8dd21ce151178bca8715d_playmist_dd_sports_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -11616,6 +11920,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_db46edea3e5aae6a063369b686c1192d_playmist_goal_tv_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -11690,6 +11996,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_c1c4607b44cda506121e777ebeafffce_playmist_bleav_football_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -11764,6 +12072,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_178fd67f7c1b0e4143333962bc7600e7_playmist_dubai_sports_2_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -11838,6 +12148,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-20/images_5704c544bcbe25521134b299a0298be7_playmist_ptv_sports_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -11918,6 +12230,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_aa4e43db11b3d698b78989797debf18c_playmist_espn400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -11992,6 +12306,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -12102,6 +12418,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_b682a582e7041a8083aa53cefbe9546e_playmist_willow_sports_2.jpg",
                 "thumbnail_wide_url": null,
@@ -12180,6 +12498,8 @@
                   "paths": []
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_c3b7a42d7ce8dd21ce151178bca8715d_playmist_dd_sports_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -12260,6 +12580,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -12334,6 +12656,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_dde39b3fb713d4946a32e2c8ad5db00a_playmist_cricket_gold_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -12408,6 +12732,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-20/images_5704c544bcbe25521134b299a0298be7_playmist_ptv_sports_400x400.jpg",
                 "thumbnail_wide_url": null,
@@ -12488,6 +12814,8 @@
                   ]
                 }
               },
+              "leaving_soon_until": null,
+              "presentation": null,
               "images": {
                 "thumbnail_url": "/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg",
                 "thumbnail_wide_url": null,
