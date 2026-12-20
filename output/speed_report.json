@@ -1,282 +1,287 @@
 [
   {
-    "name": "India Today",
-    "ttfb_ms": 909.98,
-    "cached": true
-  },
-  {
-    "name": "Bijoy TV",
-    "ttfb_ms": 681.56,
-    "cached": true
-  },
-  {
-    "name": "RTV",
-    "ttfb_ms": 222.45,
-    "cached": true
-  },
-  {
-    "name": "NTV",
-    "ttfb_ms": 660.36,
-    "cached": true
-  },
-  {
-    "name": "T Sports HD",
-    "ttfb_ms": 692.61,
-    "cached": true
-  },
-  {
-    "name": "YTV",
-    "ttfb_ms": 701.41,
-    "cached": true
-  },
-  {
-    "name": "Marquee Sports Network",
-    "ttfb_ms": 701.08,
-    "cached": true
-  },
-  {
     "name": "Xtrem Sports",
-    "ttfb_ms": 125.99,
-    "cached": true
-  },
-  {
-    "name": "Talk Sport",
-    "ttfb_ms": 717.44,
-    "cached": true
-  },
-  {
-    "name": "Somoy TV",
-    "ttfb_ms": 215.11,
-    "cached": true
-  },
-  {
-    "name": "Moonbug Kids",
-    "ttfb_ms": 274.89,
-    "cached": true
-  },
-  {
-    "name": "ATN Bangla",
-    "ttfb_ms": 711.26,
-    "cached": true
-  },
-  {
-    "name": "TVC Arabic Kids",
-    "ttfb_ms": 663.03,
-    "cached": true
-  },
-  {
-    "name": "PBS Kids",
-    "ttfb_ms": 168.7,
-    "cached": true
-  },
-  {
-    "name": "3ABN Kids",
-    "ttfb_ms": 402.69,
-    "cached": true
-  },
-  {
-    "name": "TVCARiB Kids & Teens",
-    "ttfb_ms": 349.9,
-    "cached": true
-  },
-  {
-    "name": "Food Network",
-    "ttfb_ms": 216.32,
-    "cached": true
-  },
-  {
-    "name": "Asian TV",
-    "ttfb_ms": 219.37,
-    "cached": true
-  },
-  {
-    "name": "Weather SPY",
-    "ttfb_ms": 118.8,
-    "cached": true
-  },
-  {
-    "name": "Wild TV",
-    "ttfb_ms": 111.46,
-    "cached": true
-  },
-  {
-    "name": "ABN",
-    "ttfb_ms": 243.94,
-    "cached": true
-  },
-  {
-    "name": "beIN SPORTS",
-    "ttfb_ms": 696.99,
-    "cached": true
-  },
-  {
-    "name": "Adventure Earth",
-    "ttfb_ms": 118.4,
-    "cached": true
-  },
-  {
-    "name": "Sadhna Prime News",
-    "ttfb_ms": 672.09,
-    "cached": true
-  },
-  {
-    "name": "Amc",
-    "ttfb_ms": 692.12,
-    "cached": true
-  },
-  {
-    "name": "Dios Te Ve Kids",
-    "ttfb_ms": 297.85,
-    "cached": true
-  },
-  {
-    "name": "Bangla Vision",
-    "ttfb_ms": 677.27,
-    "cached": true
-  },
-  {
-    "name": "Discovery Family",
-    "ttfb_ms": 679.29,
-    "cached": true
-  },
-  {
-    "name": "Hindi Movie Classic 24",
-    "ttfb_ms": 692.16,
-    "cached": true
+    "ttfb_ms": 146.44,
+    "cached": false
   },
   {
     "name": "Wion",
-    "ttfb_ms": 278.99,
-    "cached": true
+    "ttfb_ms": 286.3,
+    "cached": false
   },
   {
-    "name": "BBC News",
-    "ttfb_ms": 655.85,
-    "cached": true
+    "name": "Weather SPY",
+    "ttfb_ms": 132.31,
+    "cached": false
   },
   {
-    "name": "Channel 52",
-    "ttfb_ms": 721.25,
-    "cached": true
+    "name": "Wild TV",
+    "ttfb_ms": 269.21,
+    "cached": false
   },
   {
     "name": "World War TV",
-    "ttfb_ms": 475.46,
-    "cached": true
+    "ttfb_ms": 687.42,
+    "cached": false
+  },
+  {
+    "name": "ATN Bangla",
+    "ttfb_ms": 861.03,
+    "cached": false
+  },
+  {
+    "name": "kolkata TV",
+    "ttfb_ms": 858.23,
+    "cached": false
+  },
+  {
+    "name": "Channel 52",
+    "ttfb_ms": 868.77,
+    "cached": false
+  },
+  {
+    "name": "YTV",
+    "ttfb_ms": 867.15,
+    "cached": false
+  },
+  {
+    "name": "Amc",
+    "ttfb_ms": 878.38,
+    "cached": false
+  },
+  {
+    "name": "Talk Sport",
+    "ttfb_ms": 884.18,
+    "cached": false
+  },
+  {
+    "name": "Marquee Sports Network",
+    "ttfb_ms": 884.91,
+    "cached": false
+  },
+  {
+    "name": "beIN SPORTS",
+    "ttfb_ms": 882.95,
+    "cached": false
+  },
+  {
+    "name": "PBS Kids",
+    "ttfb_ms": 237.29,
+    "cached": false
+  },
+  {
+    "name": "TVCARiB Kids & Teens",
+    "ttfb_ms": 261.13,
+    "cached": false
+  },
+  {
+    "name": "T Sports HD",
+    "ttfb_ms": 840.13,
+    "cached": false
+  },
+  {
+    "name": "Hindi Movie Classic 24",
+    "ttfb_ms": 855.9,
+    "cached": false
+  },
+  {
+    "name": "Dios Te Ve Kids",
+    "ttfb_ms": 58.51,
+    "cached": false
+  },
+  {
+    "name": "NTV",
+    "ttfb_ms": 818.74,
+    "cached": false
+  },
+  {
+    "name": "RTV",
+    "ttfb_ms": 820.61,
+    "cached": false
+  },
+  {
+    "name": "Somoy TV",
+    "ttfb_ms": 852.47,
+    "cached": false
+  },
+  {
+    "name": "Bijoy TV",
+    "ttfb_ms": 835.12,
+    "cached": false
+  },
+  {
+    "name": "Food Network",
+    "ttfb_ms": 844.47,
+    "cached": false
+  },
+  {
+    "name": "Asian TV",
+    "ttfb_ms": 851.98,
+    "cached": false
+  },
+  {
+    "name": "Moonbug Kids",
+    "ttfb_ms": 170.66,
+    "cached": false
+  },
+  {
+    "name": "PTV Sports",
+    "ttfb_ms": 852.66,
+    "cached": false
+  },
+  {
+    "name": "Bangla Vision",
+    "ttfb_ms": 844.36,
+    "cached": false
+  },
+  {
+    "name": "Discovery Family",
+    "ttfb_ms": 853.99,
+    "cached": false
+  },
+  {
+    "name": "India Today",
+    "ttfb_ms": 105.14,
+    "cached": false
+  },
+  {
+    "name": "3ABN Kids",
+    "ttfb_ms": 279.63,
+    "cached": false
+  },
+  {
+    "name": "ABN",
+    "ttfb_ms": 48.78,
+    "cached": false
+  },
+  {
+    "name": "Adventure Earth",
+    "ttfb_ms": 264.32,
+    "cached": false
   },
   {
     "name": "OAN",
-    "ttfb_ms": 133.89,
-    "cached": true
+    "ttfb_ms": 399.48,
+    "cached": false
   },
   {
     "name": "Travel XP",
-    "ttfb_ms": 256.93,
-    "cached": true
+    "ttfb_ms": 175.5,
+    "cached": false
+  },
+  {
+    "name": "TVC Arabic Kids",
+    "ttfb_ms": 823.2,
+    "cached": false
   },
   {
     "name": "Fox Weather",
-    "ttfb_ms": 439.0,
-    "cached": true
+    "ttfb_ms": 204.27,
+    "cached": false
+  },
+  {
+    "name": "9x Jalwa",
+    "ttfb_ms": 814.22,
+    "cached": false
+  },
+  {
+    "name": "Sadhna Prime News",
+    "ttfb_ms": 867.45,
+    "cached": false
+  },
+  {
+    "name": "Bharat Samachar",
+    "ttfb_ms": 866.96,
+    "cached": false
+  },
+  {
+    "name": "BBC News",
+    "ttfb_ms": 826.05,
+    "cached": false
   },
   {
     "name": "Accu Weather",
-    "ttfb_ms": 176.96,
-    "cached": true
+    "ttfb_ms": 368.4,
+    "cached": false
   },
   {
     "name": "MADANI TV",
-    "ttfb_ms": 667.03,
-    "cached": true
+    "ttfb_ms": 821.03,
+    "cached": false
   },
   {
     "name": "Deen TV",
-    "ttfb_ms": 714.13,
-    "cached": true
-  },
-  {
-    "name": "Iqra Bangla",
-    "ttfb_ms": 658.98,
-    "cached": true
-  },
-  {
-    "name": "Islam TV",
-    "ttfb_ms": 487.83,
-    "cached": true
+    "ttfb_ms": 835.38,
+    "cached": false
   },
   {
     "name": "Discover Pikstan",
-    "ttfb_ms": 483.3,
-    "cached": true
+    "ttfb_ms": 287.28,
+    "cached": false
+  },
+  {
+    "name": "Islam TV",
+    "ttfb_ms": 326.64,
+    "cached": false
+  },
+  {
+    "name": "Iqra Bangla",
+    "ttfb_ms": 830.98,
+    "cached": false
   },
   {
     "name": "Goldmines",
-    "ttfb_ms": 665.75,
-    "cached": true
+    "ttfb_ms": 839.52,
+    "cached": false
   },
   {
     "name": "Goldmines Movies",
-    "ttfb_ms": 216.55,
-    "cached": true
-  },
-  {
-    "name": "Goldmines Bollywood",
-    "ttfb_ms": 216.2,
-    "cached": true
-  },
-  {
-    "name": "9X Tashan",
-    "ttfb_ms": 659.02,
-    "cached": true
-  },
-  {
-    "name": "Sangeet Bangla",
-    "ttfb_ms": 666.51,
-    "cached": true
-  },
-  {
-    "name": "Travel Channel",
-    "ttfb_ms": 662.57,
-    "cached": true
-  },
-  {
-    "name": "Rongeen TV",
-    "ttfb_ms": 692.65,
-    "cached": true
+    "ttfb_ms": 827.68,
+    "cached": false
   },
   {
     "name": "DD Bangla",
-    "ttfb_ms": 273.6,
-    "cached": true
+    "ttfb_ms": 327.53,
+    "cached": false
   },
   {
     "name": "Enter 10 Bangla",
-    "ttfb_ms": 883.8,
-    "cached": true
-  },
-  {
-    "name": "Khushboo",
-    "ttfb_ms": 656.64,
-    "cached": true
+    "ttfb_ms": 555.45,
+    "cached": false
   },
   {
     "name": "TV9 Bangla",
-    "ttfb_ms": 277.75,
-    "cached": true
+    "ttfb_ms": 276.72,
+    "cached": false
   },
   {
-    "name": "Network 10",
-    "ttfb_ms": 656.66,
-    "cached": true
+    "name": "Travel Channel",
+    "ttfb_ms": 828.23,
+    "cached": false
+  },
+  {
+    "name": "Rongeen TV",
+    "ttfb_ms": 907.09,
+    "cached": false
+  },
+  {
+    "name": "Khushboo",
+    "ttfb_ms": 811.94,
+    "cached": false
   },
   {
     "name": "Goal TV",
-    "ttfb_ms": 62.94,
-    "cached": true
+    "ttfb_ms": 145.51,
+    "cached": false
+  },
+  {
+    "name": "Network 10",
+    "ttfb_ms": 854.6,
+    "cached": false
   },
   {
     "name": "Cricket Gold",
-    "ttfb_ms": 215.67,
-    "cached": true
+    "ttfb_ms": 819.26,
+    "cached": false
   }
 ]
