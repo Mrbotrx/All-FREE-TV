@@ -2,7 +2,7 @@
 #PLAYLIST:BD-KB-IT
 #VERSION:2.0.0
 #UPDATED:2026-12-27
-#CHANNELS:60
+#CHANNELS:65
 
 #EXTINF:-1 tvg-id="" tvg-name="IPTV LINKS" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="TV MAKE",IPTV LINKS
 https://github.com/Mrbotrx/Mrbotrx/raw/refs/heads/main/IPTV_LINKS_VIDEO.mp4
@@ -37,6 +37,9 @@ https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Dios Te Ve Kids" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Kids",Dios Te Ve Kids
 https://s.emisoras.tv:8081/diostevekids/index.m3u8
 
+#EXTINF:-1 tvg-name="Kids TV" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Kids",Kids TV
+http://origin5.mediacdn.ru/live/kidstv/index.m3u8
+
 #EXTINF:-1 tvg-name="Moonbug Kids" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Kids",Moonbug Kids
 https://moonbug-rokuus.amagi.tv/playlist.m3u8
 
@@ -55,9 +58,6 @@ https://vods2.aynaott.com/hindimovies/index.m3u8
 #EXTINF:-1 tvg-name="Khushboo" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Movies",Khushboo
 https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8
 
-#EXTINF:-1 tvg-name="ATN News" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="News",ATN News
-https://tvsen6.aynaott.com/da6WMXAksrtyh/index.m3u8
-
 #EXTINF:-1 tvg-name="BBC News" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="News",BBC News
 https://tvsen7.aynaott.com/BBCNews/index.m3u8
 
@@ -65,7 +65,7 @@ https://tvsen7.aynaott.com/BBCNews/index.m3u8
 https://tvsen6.aynaott.com/pF66TkzxfnunSF/index.m3u8
 
 #EXTINF:-1 tvg-name="Jamuna TV" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="News",Jamuna TV
-https://tvsen6.aynaott.com/KGdZEdA7qzsdtjAd/index.m3u8
+https://tvsen6.aynaott.com/KGdZEdA7qzsdtj/index.m3u8
 
 #EXTINF:-1 tvg-name="NTV" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="News",NTV
 https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8
@@ -77,7 +77,7 @@ https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8
 https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Somoy TV" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="News",Somoy TV
-https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
+https://tvsen6.aynaott.com/4XcqdofghuAsds/index.m3u8
 
 #EXTINF:-1 tvg-name="beIN SPORTS" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Sports",beIN SPORTS
 https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8
@@ -92,13 +92,16 @@ https://tvsen6.aynaott.com/MSNetworkstjhhhrts/index.m3u8
 https://tvsen5.aynaott.com/kP9vX2mZ7qL5/index.m3u8
 
 #EXTINF:-1 tvg-name="T Sports HD" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Sports",T Sports HD
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+https://tvsen5.aynaott.com/TndtrtnASGfsdh/index.m3u8
 
 #EXTINF:-1 tvg-name="Talk Sport" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Sports",Talk Sport
 https://tvsen6.aynaott.com/talkSPORTAdsdgsdfg/index.m3u8
 
 #EXTINF:-1 tvg-name="Xtrem Sports" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Sports",Xtrem Sports
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
+
+#EXTINF:-1 tvg-name="9x Jalwa" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Uncategorized",9x Jalwa
+https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8
 
 #EXTINF:-1 tvg-name="9X Tashan" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Uncategorized",9X Tashan
 https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8
@@ -115,11 +118,17 @@ https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Amc" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Uncategorized",Amc
 https://tvsen6.aynaott.com/sdgavberybaebyA/index.m3u8
 
+#EXTINF:-1 tvg-name="Bharat Samachar" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Uncategorized",Bharat Samachar
+https://tvsen3.aynaott.com/m94BZDYb/index.m3u8
+
 #EXTINF:-1 tvg-name="Channel 24" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Uncategorized",Channel 24
 https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8
 
 #EXTINF:-1 tvg-name="Channel 52" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Uncategorized",Channel 52
 https://tvsen6.aynaott.com/channel52/index.m3u8
+
+#EXTINF:-1 tvg-name="CMAC TV" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Uncategorized",CMAC TV
+https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8
 
 #EXTINF:-1 tvg-name="Deen TV" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Uncategorized",Deen TV
 https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8
@@ -129,6 +138,9 @@ https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Discovery Family" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Uncategorized",Discovery Family
 https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8
+
+#EXTINF:-1 tvg-name="ETV" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Uncategorized",ETV
+https://tvsen6.aynaott.com/y4mEVZNAAGb/index.m3u8
 
 #EXTINF:-1 tvg-name="Fox Weather" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Uncategorized",Fox Weather
 https://247wlive.foxweather.com/stream/index.m3u8
@@ -159,6 +171,9 @@ https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
 
 #EXTINF:-1 tvg-name="My TV" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Uncategorized",My TV
 https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8
+
+#EXTINF:-1 tvg-name="Network 10" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Uncategorized",Network 10
+https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8
 
 #EXTINF:-1 tvg-name="OAN" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Uncategorized",OAN
 https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8
