@@ -21,11 +21,6 @@
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
-      "name": "Ekattor TV",
-      "url": "https://tvsen6.aynaott.com/EWDrV5QskaARBN/index.m3u8",
-      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
-    },
-    {
       "name": "Enter 10 Bangla",
       "url": "https://live-bangla.akamaized.net/liveabr/playlist.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
@@ -63,6 +58,11 @@
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
+      "name": "TVC Arabic Kids",
+      "url": "https://tvsen6.aynaott.com/TVCArabicKids/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
+    },
+    {
       "name": "TVCARiB Kids & Teens",
       "url": "https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
@@ -78,9 +78,19 @@
       "name": "Hindi Movie Classic 24",
       "url": "https://vods2.aynaott.com/hindimovies/index.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
+    },
+    {
+      "name": "Khushboo",
+      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     }
   ],
   "News": [
+    {
+      "name": "ATN News",
+      "url": "https://tvsen6.aynaott.com/da6WMXAks547t/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
+    },
     {
       "name": "BBC News",
       "url": "https://tvsen7.aynaott.com/BBCNews/index.m3u8",
@@ -94,6 +104,11 @@
     {
       "name": "Jamuna TV",
       "url": "https://tvsen6.aynaott.com/KGdZEdA7qzsd/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
+    },
+    {
+      "name": "MSNBC News",
+      "url": "https://tvsen6.aynaott.com/msnbcxfdsths457bh/index.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
@@ -114,11 +129,6 @@
     {
       "name": "Sky News Weather",
       "url": "https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8",
-      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
-    },
-    {
-      "name": "Somoy TV",
-      "url": "https://tvsen6.aynaott.com/4XcqdofghBNGSfbf/index.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     }
   ],
@@ -160,6 +170,11 @@
     }
   ],
   "Uncategorized": [
+    {
+      "name": "9x Jalwa",
+      "url": "https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
+    },
     {
       "name": "9X Tashan",
       "url": "https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8",
@@ -226,6 +241,11 @@
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
+      "name": "Fox business",
+      "url": "https://tvsen6.aynaott.com/foxbusinesszdh/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
+    },
+    {
       "name": "Fox Weather",
       "url": "https://247wlive.foxweather.com/stream/index.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
@@ -238,11 +258,6 @@
     {
       "name": "Goldmines",
       "url": "https://tvsen3.aynaott.com/VamXuQH8/index.m3u8",
-      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
-    },
-    {
-      "name": "Hum TV",
-      "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
@@ -261,18 +276,8 @@
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
-      "name": "Maasranga TV",
-      "url": "https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8",
-      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
-    },
-    {
       "name": "MADANI TV",
       "url": "https://tvsen3.aynaott.com/z24qLsqV/index.m3u8",
-      "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
-    },
-    {
-      "name": "Network 10",
-      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
       "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
     },
     {
