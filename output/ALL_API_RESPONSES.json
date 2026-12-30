@@ -1020,16 +1020,16 @@
               "taxonomies": {
                 "category": [
                   {
-                    "id": "019efa45-d874-73b1-8fbc-6f37e23c2789",
-                    "slug": "channel-sports",
-                    "title": "Sports",
-                    "nav_path": "/t/category/channel-sports"
-                  },
-                  {
                     "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
                     "slug": "channel-channels",
                     "title": "Channels",
                     "nav_path": "/t/category/channel-channels"
+                  },
+                  {
+                    "id": "019efa45-d874-73b1-8fbc-6f37e23c2789",
+                    "slug": "channel-sports",
+                    "title": "Sports",
+                    "nav_path": "/t/category/channel-sports"
                   }
                 ]
               },
@@ -1258,16 +1258,16 @@
               "taxonomies": {
                 "category": [
                   {
-                    "id": "019efa45-d874-73b1-8fbc-6f37e23c2789",
-                    "slug": "channel-sports",
-                    "title": "Sports",
-                    "nav_path": "/t/category/channel-sports"
-                  },
-                  {
                     "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
                     "slug": "channel-channels",
                     "title": "Channels",
                     "nav_path": "/t/category/channel-channels"
+                  },
+                  {
+                    "id": "019efa45-d874-73b1-8fbc-6f37e23c2789",
+                    "slug": "channel-sports",
+                    "title": "Sports",
+                    "nav_path": "/t/category/channel-sports"
                   }
                 ]
               },
@@ -2615,16 +2615,16 @@
               "taxonomies": {
                 "category": [
                   {
-                    "id": "019efa45-d634-79d3-a14c-9be603ffdfbe",
-                    "slug": "channel-bangla",
-                    "title": "Bangla",
-                    "nav_path": "/t/category/channel-bangla"
-                  },
-                  {
                     "id": "019efa45-d8a7-74a3-9096-899cfe5e065f",
                     "slug": "channel-channels",
                     "title": "Channels",
                     "nav_path": "/t/category/channel-channels"
+                  },
+                  {
+                    "id": "019efa45-d634-79d3-a14c-9be603ffdfbe",
+                    "slug": "channel-bangla",
+                    "title": "Bangla",
+                    "nav_path": "/t/category/channel-bangla"
                   }
                 ]
               },
